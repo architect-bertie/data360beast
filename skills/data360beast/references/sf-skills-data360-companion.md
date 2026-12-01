@@ -11,10 +11,11 @@ checks, templates, and CLI troubleshooting.
 
 ## Approved Upstream Skills
 
-- `data360-schema-get`
 - `data360-code-extension-generate`
 
 ## Retired Companions
+
+Upstream removed `data360-schema-get` in commit `23d70a44e358330a5f0d47849556024b6fae2ab6`; existing local copies may be stale.
 
 Upstream removed `data360-orchestrate`, `data360-connect`, `data360-prepare`,
 `data360-harmonize`, `data360-segment`, `data360-activate`, and `data360-query`
@@ -24,8 +25,7 @@ be stale.
 
 Use Beast's `sf-datacloud` specialist for cross-phase work and the matching
 `sf-datacloud-*` specialist from [the skill crosswalk](../../../docs/skills.md)
-for other phases. Schema retrieval and Code Extension work retain the two
-companions above. Retirement does not remove product capabilities or establish
+for other phases. Code Extension work retains the companion above. Retirement does not remove product capabilities or establish
 a replacement CLI workflow; execution still requires Beast preflight,
 authorization, and operation-specific readback.
 

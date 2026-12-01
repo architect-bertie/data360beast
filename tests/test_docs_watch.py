@@ -162,8 +162,8 @@ class DocsWatchTests(unittest.TestCase):
         active = {entry["upstreamName"] for entry in contract["companionSkills"]}
         retired = {entry["upstreamName"] for entry in contract["retiredCompanionSkills"]}
         self.assertEqual(active, set(installer.COMPANION_SKILLS))
-        self.assertEqual(active, {"data360-schema-get", "data360-code-extension-generate"})
-        self.assertEqual(len(retired), 7)
+        self.assertEqual(active, {"data360-code-extension-generate"})
+        self.assertEqual(len(retired), 8)
         self.assertFalse(active & retired)
 
     def test_url_normalization_and_source_classification(self):

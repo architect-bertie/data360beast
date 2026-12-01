@@ -22,7 +22,6 @@ ARCHIVE_URL = "https://github.com/forcedotcom/sf-skills/archive/{ref}.zip"
 DEFAULT_REF = "main"
 
 COMPANION_SKILLS = [
-    "data360-schema-get",
     "data360-code-extension-generate",
 ]
 

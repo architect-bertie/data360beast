@@ -1,6 +1,6 @@
 # Data 360 Help Index
 
-Indexed articles: 476
+Indexed articles: 491
 
 This public index lists the official Salesforce Help pages analyzed for
 Data360 Beast. Raw extracted article bodies and generated local summaries are
@@ -19,9 +19,9 @@ Discovery depth: 4
 | --- | --- | --- | --- | --- |
 | Get Started with Data 360 | data.c360_a_product_considerations.htm | 0 | 7971 | https://help.salesforce.com/s/articleView?id=data.c360_a_product_considerations.htm&language=en_US&type=5 |
 | Use Search for AI, Automation, and Analytics | sf.c360_a_search_index_ground_ai.htm | 0 | 9379 | https://help.salesforce.com/s/articleView?id=sf.c360_a_search_index_ground_ai.htm&language=en_US&type=5 |
-| Agentforce Session Tracing | ai.generative_ai_session_trace.htm | 0 | 4213 | https://help.salesforce.com/s/articleView?id=ai.generative_ai_session_trace.htm&language=en_US&type=5 |
+| Agentforce Session Tracing | ai.generative_ai_session_trace.htm | 0 | 5559 | https://help.salesforce.com/s/articleView?id=ai.generative_ai_session_trace.htm&language=en_US&type=5 |
 | Configure Personalization: Get Context Action | mktg.persnl_agentforce_configure_get_context_action.htm | 0 | 4202 | https://help.salesforce.com/s/articleView?id=mktg.persnl_agentforce_configure_get_context_action.htm&language=en_US&type=5 |
-| Data 360 Glossary of Terms | sf.c360_a_glossary_guide.htm | 0 | 38019 | https://help.salesforce.com/s/articleView?id=sf.c360_a_glossary_guide.htm&language=en_US&type=5 |
+| Data 360 Glossary of Terms | sf.c360_a_glossary_guide.htm | 0 | 45427 | https://help.salesforce.com/s/articleView?id=sf.c360_a_glossary_guide.htm&language=en_US&type=5 |
 | Activation Record Home in Data 360 | data.c360_a_activations_publish_history.htm | 4 | 4317 | https://help.salesforce.com/s/articleView?id=data.c360_a_activations_publish_history.htm&language=en_US&type=5 |
 | Bring Your Own Model | data.c360_a_bring_your_own_model.htm | 4 | 3235 | https://help.salesforce.com/s/articleView?id=data.c360_a_bring_your_own_model.htm&language=en_US&type=5 |
 | Data 360 Limits and Guidelines | data.c360_a_considerations_and_guidelines.htm | 4 | 63 | https://help.salesforce.com/s/articleView?id=data.c360_a_considerations_and_guidelines.htm&language=en_US&type=5 |
@@ -36,13 +36,13 @@ Discovery depth: 4
 | Optimize Queries with Secondary Indexes | data.c360_a_query_secondary_indexes.htm | 4 | 5767 | https://help.salesforce.com/s/articleView?id=data.c360_a_query_secondary_indexes.htm&language=en_US&type=5 |
 | Segment Types and Statuses | data.c360_a_segment_types_statuses.htm | 4 | 4611 | https://help.salesforce.com/s/articleView?id=data.c360_a_segment_types_statuses.htm&language=en_US&type=5 |
 | About Tableau Semantics | analytics.c360_a_sl_get_started.htm | 4 | 2151 | https://help.salesforce.com/s/articleView?id=analytics.c360_a_sl_get_started.htm&language=en_US&type=5 |
-| Billing Considerations for Data Ingestion | data.c360_a_billing_considerations_for_data_ingestion.htm | 4 | 6582 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_ingestion.htm&language=en_US&type=5 |
-| Billing Considerations for Data Transforms | data.c360_a_billing_considerations_for_data_transforms.htm | 4 | 9081 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_transforms.htm&language=en_US&type=5 |
-| Billing Considerations for Identity Resolution | data.c360_a_billing_considerations_for_identity_resolution.htm | 4 | 9365 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_identity_resolution.htm&language=en_US&type=5 |
+| Billing Considerations for Data Ingestion | data.c360_a_billing_considerations_for_data_ingestion.htm | 4 | 6538 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_ingestion.htm&language=en_US&type=5 |
+| Billing Considerations for Data Transforms | data.c360_a_billing_considerations_for_data_transforms.htm | 4 | 9250 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_transforms.htm&language=en_US&type=5 |
+| Billing Considerations for Identity Resolution | data.c360_a_billing_considerations_for_identity_resolution.htm | 4 | 9586 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_identity_resolution.htm&language=en_US&type=5 |
 | Monitor Model Activity | data.c360_a_ai_foundation_models_configured_monitor.htm | 4 | 1342 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_foundation_models_configured_monitor.htm&language=en_US&type=5 |
 | About Data Spaces | data.c360_a_data_spaces.htm | 4 | 6997 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_spaces.htm&language=en_US&type=5 |
 | Use Data Cloud APIs with Data Spaces | data.c360_a_using_data_cloud_apis_with_data_spaces.htm | 4 | 2626 | https://help.salesforce.com/s/articleView?id=data.c360_a_using_data_cloud_apis_with_data_spaces.htm&language=en_US&type=5 |
-| Data 360 Standard Permission Sets | data.c360_a_userpermissions.htm | 2 | 8940 | https://help.salesforce.com/s/articleView?id=data.c360_a_userpermissions.htm&language=en_US&type=5 |
+| Data 360 Standard Permission Sets | data.c360_a_userpermissions.htm | 2 | 8943 | https://help.salesforce.com/s/articleView?id=data.c360_a_userpermissions.htm&language=en_US&type=5 |
 | Create a Hybrid Search Index with Advanced Setup | data.c360_a_hybridsearch_index_create.htm | 2 | 13412 | https://help.salesforce.com/s/articleView?id=data.c360_a_hybridsearch_index_create.htm&language=en_US&type=5 |
 | Create an Individual Retriever | data.c360_a_ai_retriever_create.htm | 3 | 6041 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever_create.htm&language=en_US&type=5 |
 | Data 360 Limits and Guidelines | data.c360_a_limits_and_guidelines.htm | 1 | 63 | https://help.salesforce.com/s/articleView?id=data.c360_a_limits_and_guidelines.htm&language=en_US&type=5 |
@@ -50,8 +50,8 @@ Discovery depth: 4
 | Data 360 Architecture Strategy | data.c360_a_data_cloud_architecture_strategy.htm | 4 | 5459 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_architecture_strategy.htm&language=en_US&type=5 |
 | Data Governance in Data 360 | data.c360_a_data_gov_capabilities.htm | 3 | 4105 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_gov_capabilities.htm&language=en_US&type=5 |
 | Create a Data 360 Sandbox | data.c360_a_data_cloud_sandbox_create.htm | 4 | 7492 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_sandbox_create.htm&language=en_US&type=5 |
-| Considerations for Data Cloud One in a Sandbox Org | data.c360_a_data_cloud_one_sandboxes.htm | 3 | 4114 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_one_sandboxes.htm&language=en_US&type=5 |
-| Data Cloud One Companion Connections | data.c360_a_companion_connections.htm | 2 | 3793 | https://help.salesforce.com/s/articleView?id=data.c360_a_companion_connections.htm&language=en_US&type=5 |
+| Considerations for Data Cloud One in a Sandbox Org | data.c360_a_data_cloud_one_sandboxes.htm | 4 | 5595 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_one_sandboxes.htm&language=en_US&type=5 |
+| Data Cloud One Companion Connections | data.c360_a_companion_connections.htm | 2 | 3226 | https://help.salesforce.com/s/articleView?id=data.c360_a_companion_connections.htm&language=en_US&type=5 |
 | About Salesforce Data 360 | data.c360_a_data_cloud.htm | 1 | 10454 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud.htm&language=en_US&type=5 |
 | Set Up and Turn On Data 360 | data.c360_a_setup_provision.htm | 1 | 2283 | https://help.salesforce.com/s/articleView?id=data.c360_a_setup_provision.htm&language=en_US&type=5 |
 | Create Data 360 Users and Assign Permissions | data.c360_a_setup_walkthrough.htm | 1 | 3060 | https://help.salesforce.com/s/articleView?id=data.c360_a_setup_walkthrough.htm&language=en_US&type=5 |
@@ -64,27 +64,28 @@ Discovery depth: 4
 | General Set Up Tasks in Data 360 | data.c360_a_admin_maintenance_tasks.htm | 1 | 2591 | https://help.salesforce.com/s/articleView?id=data.c360_a_admin_maintenance_tasks.htm&language=en_US&type=5 |
 | Find Your Instance and Endpoint Information | data.c360_a_find_your_functional_domain.htm | 1 | 1782 | https://help.salesforce.com/s/articleView?id=data.c360_a_find_your_functional_domain.htm&language=en_US&type=5 |
 | Chunk and Index Data Model Objects | data.c360_a_search_index_chunk_index_dmo.htm | 1 | 2091 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_chunk_index_dmo.htm&language=en_US&type=5 |
-| Chunk Data | data.c360_a_search_index_grounding.htm | 1 | 2957 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_grounding.htm&language=en_US&type=5 |
+| Chunk Data | data.c360_a_search_index_grounding.htm | 1 | 2958 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_grounding.htm&language=en_US&type=5 |
 | Vector Search | data.c360_a_search_index_vector_index.htm | 1 | 4031 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_vector_index.htm&language=en_US&type=5 |
 | Hybrid Search | data.c360_a_hybridsearch_index.htm | 1 | 6006 | https://help.salesforce.com/s/articleView?id=data.c360_a_hybridsearch_index.htm&language=en_US&type=5 |
 | Manage Search Indexes | data.c360_a_search_index_manage.htm | 1 | 2482 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_manage.htm&language=en_US&type=5 |
 | Optimizing Search Indexes: Field Selection and Chunking | data.c360_a_search_index_optimize.htm | 1 | 5668 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_optimize.htm&language=en_US&type=5 |
 | Search Index Reference | data.c360_a_search_index_reference.htm | 1 | 5645 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_reference.htm&language=en_US&type=5 |
 | Using Retrieval Augmented Generation | data.c360_a_rag_overview.htm | 1 | 4141 | https://help.salesforce.com/s/articleView?id=data.c360_a_rag_overview.htm&language=en_US&type=5 |
-| Billing Considerations for Unstructured Data and Search Index | data.c360_a_unstructured_data_billing_considerations.htm | 1 | 12447 | https://help.salesforce.com/s/articleView?id=data.c360_a_unstructured_data_billing_considerations.htm&language=en_US&type=5 |
+| Billing Considerations for Unstructured Data and Search Index | data.c360_a_unstructured_data_billing_considerations.htm | 1 | 12668 | https://help.salesforce.com/s/articleView?id=data.c360_a_unstructured_data_billing_considerations.htm&language=en_US&type=5 |
 | Unstructured Data in Data 360 | data.c360_a_unstructured_data_about.htm | 1 | 6463 | https://help.salesforce.com/s/articleView?id=data.c360_a_unstructured_data_about.htm&language=en_US&type=5 |
-| Build and Manage Data Graphs | data.c360_a_build_and_manage_data_graphs.htm | 1 | 6462 | https://help.salesforce.com/s/articleView?id=data.c360_a_build_and_manage_data_graphs.htm&language=en_US&type=5 |
-| Data 360 Glossary of Terms | data.c360_a_glossary_guide.htm | 1 | 38019 | https://help.salesforce.com/s/articleView?id=data.c360_a_glossary_guide.htm&language=en_US&type=5 |
+| Manage Data Shares | data.c360_a_manage_data_shares.htm | 1 | 1978 | https://help.salesforce.com/s/articleView?id=data.c360_a_manage_data_shares.htm&language=en_US&type=5 |
+| Build and Manage Data Graphs | data.c360_a_build_and_manage_data_graphs.htm | 1 | 6991 | https://help.salesforce.com/s/articleView?id=data.c360_a_build_and_manage_data_graphs.htm&language=en_US&type=5 |
+| Data 360 Glossary of Terms | data.c360_a_glossary_guide.htm | 1 | 45427 | https://help.salesforce.com/s/articleView?id=data.c360_a_glossary_guide.htm&language=en_US&type=5 |
 | Connect Salesforce Data to Data 360 | data.c360_a_connect_data_task_steps.htm | 2 | 5343 | https://help.salesforce.com/s/articleView?id=data.c360_a_connect_data_task_steps.htm&language=en_US&type=5 |
-| Data Services Billable Usage Types for Data 360 | data.c360_a_data_usage_types.htm | 2 | 13774 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_usage_types.htm&language=en_US&type=5 |
+| Data Services Billable Usage Types for Data 360 | data.c360_a_data_usage_types.htm | 2 | 13951 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_usage_types.htm&language=en_US&type=5 |
 | Unlock Hidden Insights with Tableau | data.c360_a_dc_for_tableau.htm | 2 | 17605 | https://help.salesforce.com/s/articleView?id=data.c360_a_dc_for_tableau.htm&language=en_US&type=5 |
 | Data to Decisions: Data 360 and Tableau Next | data.c360_a_datacloud_tableaunext.htm | 2 | 8186 | https://help.salesforce.com/s/articleView?id=data.c360_a_datacloud_tableaunext.htm&language=en_US&type=5 |
 | Create Segments in Data 360 | data.c360_a_segments.htm | 2 | 5719 | https://help.salesforce.com/s/articleView?id=data.c360_a_segments.htm&language=en_US&type=5 |
 | Better Together: Data and AI | data.c360_a_dc_ai.htm | 2 | 8988 | https://help.salesforce.com/s/articleView?id=data.c360_a_dc_ai.htm&language=en_US&type=5 |
-| A Solid Data Foundation: Data 360 and Informatica IDMC | data.c360_a_informatica.htm | 2 | 5532 | https://help.salesforce.com/s/articleView?id=data.c360_a_informatica.htm&language=en_US&type=5 |
+| A Solid Data Foundation: Data 360 and Informatica IDMC | data.c360_a_informatica.htm | 2 | 5553 | https://help.salesforce.com/s/articleView?id=data.c360_a_informatica.htm&language=en_US&type=5 |
 | Data Builds the Foundation for Marketing | data.c360_a_datacloud_mktgnext.htm | 2 | 7350 | https://help.salesforce.com/s/articleView?id=data.c360_a_datacloud_mktgnext.htm&language=en_US&type=5 |
 | About Data 360 Releases | data.c360_a_dc_releases.htm | 2 | 4905 | https://help.salesforce.com/s/articleView?id=data.c360_a_dc_releases.htm&language=en_US&type=5 |
-| Data 360 Resources | data.c360_a_dc_resources.htm | 2 | 20558 | https://help.salesforce.com/s/articleView?id=data.c360_a_dc_resources.htm&language=en_US&type=5 |
+| Data 360 Resources | data.c360_a_dc_resources.htm | 2 | 20553 | https://help.salesforce.com/s/articleView?id=data.c360_a_dc_resources.htm&language=en_US&type=5 |
 | Data 360 Thought Leadership Content | data.c360_a_dc_blogs.htm | 2 | 7998 | https://help.salesforce.com/s/articleView?id=data.c360_a_dc_blogs.htm&language=en_US&type=5 |
 | Data 360 and Cross-Cloud Implementation Guides | data.c360_a_imp_guides.htm | 2 | 4212 | https://help.salesforce.com/s/articleView?id=data.c360_a_imp_guides.htm&language=en_US&type=5 |
 | Data 360 Cross-Product Solutions | data.c360_a_solutions.htm | 2 | 10347 | https://help.salesforce.com/s/articleView?id=data.c360_a_solutions.htm&language=en_US&type=5 |
@@ -104,26 +105,26 @@ Discovery depth: 4
 | Data Cloud License Billing and Limits | data.c360_a_data_cloud_license.htm | 2 | 2689 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_license.htm&language=en_US&type=5 |
 | Customer Data Platform License Billing and Limits | data.c360_a_cdp_license.htm | 2 | 2050 | https://help.salesforce.com/s/articleView?id=data.c360_a_cdp_license.htm&language=en_US&type=5 |
 | Grant or Remove Access to Data Explorer or Profile Explorer | data.c360_a_enable_data_explorer_permissions.htm | 2 | 2678 | https://help.salesforce.com/s/articleView?id=data.c360_a_enable_data_explorer_permissions.htm&language=en_US&type=5 |
-| Configure User Permissions for an External Salesforce Org Connection in Data 360 | data.c360_a_setting_user_permissions_to_connect_external_org.htm | 2 | 1936 | https://help.salesforce.com/s/articleView?id=data.c360_a_setting_user_permissions_to_connect_external_org.htm&language=en_US&type=5 |
+| Configure User Permissions for an External Salesforce Org Connection in Data 360 | data.c360_a_setting_user_permissions_to_connect_external_org.htm | 2 | 2390 | https://help.salesforce.com/s/articleView?id=data.c360_a_setting_user_permissions_to_connect_external_org.htm&language=en_US&type=5 |
 | Set Up Connectors with Google OAuth | data.c360_a_setup_oauth_google.htm | 2 | 4036 | https://help.salesforce.com/s/articleView?id=data.c360_a_setup_oauth_google.htm&language=en_US&type=5 |
 | Set Up Connectors with LinkedIn OAuth | data.c360_a_setup_oauth_linkedin.htm | 2 | 3150 | https://help.salesforce.com/s/articleView?id=data.c360_a_setup_oauth_linkedin.htm&language=en_US&type=5 |
 | Set Up Connectors with Microsoft OAuth | data.c360_a_setup_oauth_microsoft.htm | 2 | 3515 | https://help.salesforce.com/s/articleView?id=data.c360_a_setup_oauth_microsoft.htm&language=en_US&type=5 |
 | Set Up Connectors with OpenId Connect OAuth | data.c360_a_setup_oauth_openid.htm | 2 | 3556 | https://help.salesforce.com/s/articleView?id=data.c360_a_setup_oauth_openid.htm&language=en_US&type=5 |
 | Disconnect a Data Source | data.c360_a_disconnect_a_data_source.htm | 2 | 1557 | https://help.salesforce.com/s/articleView?id=data.c360_a_disconnect_a_data_source.htm&language=en_US&type=5 |
-| Set Up an External Activation Platform | data.c360_a_connect_external_activation_platform.htm | 2 | 4828 | https://help.salesforce.com/s/articleView?id=data.c360_a_connect_external_activation_platform.htm&language=en_US&type=5 |
+| Set Up an External Activation Platform | data.c360_a_connect_external_activation_platform.htm | 2 | 4985 | https://help.salesforce.com/s/articleView?id=data.c360_a_connect_external_activation_platform.htm&language=en_US&type=5 |
 | Set Up an Amazon S3 Target Connection | data.c360_a_set_up_an_amazon_s3_target_connection.htm | 2 | 3095 | https://help.salesforce.com/s/articleView?id=data.c360_a_set_up_an_amazon_s3_target_connection.htm&language=en_US&type=5 |
 | Set Up an Amazon Kinesis Target Connection | data.c360_a_set_up_an_amazon_kinesis_target_connection.htm | 2 | 5809 | https://help.salesforce.com/s/articleView?id=data.c360_a_set_up_an_amazon_kinesis_target_connection.htm&language=en_US&type=5 |
 | Set Up an SFTP Target Connection | data.c360_a_set_up_an_sftp_target_connection.htm | 2 | 3591 | https://help.salesforce.com/s/articleView?id=data.c360_a_set_up_an_sftp_target_connection.htm&language=en_US&type=5 |
 | Set Up a Microsoft Azure Target Connection | data.c360_a_set_up_a_microsoft_azure_target_connection.htm | 2 | 4331 | https://help.salesforce.com/s/articleView?id=data.c360_a_set_up_a_microsoft_azure_target_connection.htm&language=en_US&type=5 |
-| Set Up a Google Cloud Storage Target Connection | data.c360_a_set_up_a_google_cloud_storage_target_connection.htm | 2 | 3646 | https://help.salesforce.com/s/articleView?id=data.c360_a_set_up_a_google_cloud_storage_target_connection.htm&language=en_US&type=5 |
-| Document AI | data.c360_a_document_ai.htm | 2 | 7469 | https://help.salesforce.com/s/articleView?id=data.c360_a_document_ai.htm&language=en_US&type=5 |
+| Set Up a Google Cloud Storage Target Connection | data.c360_a_set_up_a_google_cloud_storage_target_connection.htm | 2 | 3606 | https://help.salesforce.com/s/articleView?id=data.c360_a_set_up_a_google_cloud_storage_target_connection.htm&language=en_US&type=5 |
+| Document AI | data.c360_a_document_ai.htm | 2 | 9345 | https://help.salesforce.com/s/articleView?id=data.c360_a_document_ai.htm&language=en_US&type=5 |
 | Explore and Research Content with Notebook AI | data.c360_a_notebook_ai_research_analyze.htm | 2 | 5342 | https://help.salesforce.com/s/articleView?id=data.c360_a_notebook_ai_research_analyze.htm&language=en_US&type=5 |
 | Intelligent Context in Data 360 | data.c360_a_intelligent_context.htm | 2 | 4967 | https://help.salesforce.com/s/articleView?id=data.c360_a_intelligent_context.htm&language=en_US&type=5 |
 | LLM-based Parsing and Preprocessing | data.c360_a_llm_parsing_preprocessing.htm | 2 | 2408 | https://help.salesforce.com/s/articleView?id=data.c360_a_llm_parsing_preprocessing.htm&language=en_US&type=5 |
 | Create a Vector Search Index with Advanced Setup | data.c360_a_search_index_create_vector_index_config.htm | 2 | 12967 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_create_vector_index_config.htm&language=en_US&type=5 |
 | Enriched Indexing of Content Chunks | data.c360_a_search_index_enriched_index.htm | 2 | 5480 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_enriched_index.htm&language=en_US&type=5 |
 | Predictive AI | data.c360_a_ai_predictive.htm | 2 | 27111 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_predictive.htm&language=en_US&type=5 |
-| Salesforce Catalog | data.c360_a_salesforce_catalog.htm | 2 | 4225 | https://help.salesforce.com/s/articleView?id=data.c360_a_salesforce_catalog.htm&language=en_US&type=5 |
+| Salesforce Catalog | data.c360_a_salesforce_catalog.htm | 2 | 4364 | https://help.salesforce.com/s/articleView?id=data.c360_a_salesforce_catalog.htm&language=en_US&type=5 |
 | Fiscal Calendar Options for Data 360 Queries | data.c360_a_standard_fiscal_calendar_setup.htm | 2 | 2871 | https://help.salesforce.com/s/articleView?id=data.c360_a_standard_fiscal_calendar_setup.htm&language=en_US&type=5 |
 | Using Currencies in Data Cloud | data.c360_a_multi_currency_how_it_works.htm | 2 | 4295 | https://help.salesforce.com/s/articleView?id=data.c360_a_multi_currency_how_it_works.htm&language=en_US&type=5 |
 | Data 360 Time Zones | data.c360_a_time_zones.htm | 2 | 821 | https://help.salesforce.com/s/articleView?id=data.c360_a_time_zones.htm&language=en_US&type=5 |
@@ -131,7 +132,7 @@ Discovery depth: 4
 | Allowlisting | data.c360_a_allowlist.htm | 2 | 3174 | https://help.salesforce.com/s/articleView?id=data.c360_a_allowlist.htm&language=en_US&type=5 |
 | Chunk DMO | data.c360_a_search_index_chunk_dmo.htm | 2 | 1907 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_chunk_dmo.htm&language=en_US&type=5 |
 | Index DMO | data.c360_a_search_index_index_dmo.htm | 2 | 1300 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_index_dmo.htm&language=en_US&type=5 |
-| Chunking Strategies | data.c360_a_search_index_supported_chunking_strategies.htm | 2 | 12696 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_supported_chunking_strategies.htm&language=en_US&type=5 |
+| Chunking Strategies | data.c360_a_search_index_supported_chunking_strategies.htm | 2 | 12733 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_supported_chunking_strategies.htm&language=en_US&type=5 |
 | How the Max Token Setting Affects Chunking | data.c360_a_search_index_max_token_setting.htm | 2 | 1784 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_max_token_setting.htm&language=en_US&type=5 |
 | Citations for Content Chunks | data.c360_a_search_index_chunk_citations.htm | 2 | 1570 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_chunk_citations.htm&language=en_US&type=5 |
 | Run Vector Searches Using Query API | data.c360_a_search_index_query.htm | 2 | 3962 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_query.htm&language=en_US&type=5 |
@@ -145,7 +146,7 @@ Discovery depth: 4
 | Hybrid Search Best Practices | data.c360_a_hybridsearch_best_practices.htm | 2 | 4408 | https://help.salesforce.com/s/articleView?id=data.c360_a_hybridsearch_best_practices.htm&language=en_US&type=5 |
 | Hybrid Search Autodrop Best Practices | data.c360_a_hybridsearch_autodrop_best_practices.htm | 2 | 4494 | https://help.salesforce.com/s/articleView?id=data.c360_a_hybridsearch_autodrop_best_practices.htm&language=en_US&type=5 |
 | Create a Search Index Configuration with Easy Setup | data.c360_a_search_index_easy_setup_search_index.htm | 2 | 3380 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_easy_setup_search_index.htm&language=en_US&type=5 |
-| View Search Index Status and Process History | data.c360_a_search_index_view_search_index.htm | 2 | 4799 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_view_search_index.htm&language=en_US&type=5 |
+| View Search Index Status and Process History | data.c360_a_search_index_view_search_index.htm | 2 | 4891 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_view_search_index.htm&language=en_US&type=5 |
 | Edit Search Index Configurations | data.c360_a_search_index_edit_search_index.htm | 2 | 1533 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_edit_search_index.htm&language=en_US&type=5 |
 | Rebuild a Search Index Configuration | data.c360_a_search_index_rebuild_search_index.htm | 2 | 2523 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_rebuild_search_index.htm&language=en_US&type=5 |
 | Delete Search Index Configurations | data.c360_a_search_index_delete_index_config.htm | 2 | 1858 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_delete_index_config.htm&language=en_US&type=5 |
@@ -157,10 +158,16 @@ Discovery depth: 4
 | Search Index Types in Data 360 | data.c360_a_search_index_types.htm | 2 | 2646 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_types.htm&language=en_US&type=5 |
 | Retrieve Data | data.c360_a_ai_retriever.htm | 2 | 9869 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever.htm&language=en_US&type=5 |
 | Use Search for AI, Automation, and Analytics | data.c360_a_search_index_ground_ai.htm | 2 | 9379 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_ground_ai.htm&language=en_US&type=5 |
-| Flex Credits Billable Usage Types for Data 360 | data.c360_a_flex_credits_for_data360.htm | 2 | 10038 | https://help.salesforce.com/s/articleView?id=data.c360_a_flex_credits_for_data360.htm&language=en_US&type=5 |
+| Flex Credits Billable Usage Types for Data 360 | data.c360_a_flex_credits_for_data360.htm | 2 | 10423 | https://help.salesforce.com/s/articleView?id=data.c360_a_flex_credits_for_data360.htm&language=en_US&type=5 |
 | Using Unstructured Data in Data 360 | data.c360_a_unstructured_data_connect_overview.htm | 2 | 5957 | https://help.salesforce.com/s/articleView?id=data.c360_a_unstructured_data_connect_overview.htm&language=en_US&type=5 |
 | Unstructured Data Workflow | data.c360_a_unstructured_data_workflow.htm | 2 | 4388 | https://help.salesforce.com/s/articleView?id=data.c360_a_unstructured_data_workflow.htm&language=en_US&type=5 |
 | Fully Qualified Keys in Data Objects | data.c360_a_dlo_dmo_key_qualifiers.htm | 2 | 2632 | https://help.salesforce.com/s/articleView?id=data.c360_a_dlo_dmo_key_qualifiers.htm&language=en_US&type=5 |
+| Create a Data Share | data.c360_a_create_data_shares.htm | 2 | 2496 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_data_shares.htm&language=en_US&type=5 |
+| Clone a Data Share | data.c360_a_clone_data_shares.htm | 2 | 1522 | https://help.salesforce.com/s/articleView?id=data.c360_a_clone_data_shares.htm&language=en_US&type=5 |
+| Edit a Data Share | data.c360_a_edit_data_shares.htm | 2 | 1941 | https://help.salesforce.com/s/articleView?id=data.c360_a_edit_data_shares.htm&language=en_US&type=5 |
+| Link or Unlink Data Shares and Data Share Targets | data.c360_a_link_data_shares_with_data_share_target.htm | 2 | 1504 | https://help.salesforce.com/s/articleView?id=data.c360_a_link_data_shares_with_data_share_target.htm&language=en_US&type=5 |
+| Delete a Data Share | data.c360_a_delete_data_shares.htm | 2 | 1517 | https://help.salesforce.com/s/articleView?id=data.c360_a_delete_data_shares.htm&language=en_US&type=5 |
+| Delete a Data Share Target | data.c360_a_delete_data_shares_target.htm | 2 | 1545 | https://help.salesforce.com/s/articleView?id=data.c360_a_delete_data_shares_target.htm&language=en_US&type=5 |
 | Create a Data Graph | data.c360_a_create_a_data_graph.htm | 2 | 6233 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_a_data_graph.htm&language=en_US&type=5 |
 | Create a Data Graph from a Data Kit | data.c360_a_create_a_data_graph_data_kit.htm | 2 | 2581 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_a_data_graph_data_kit.htm&language=en_US&type=5 |
 | Redeploy a Data Kit When Its Data Graph Is Deployed | data.c360_a_redeploy_datakit_for_dg.htm | 2 | 1748 | https://help.salesforce.com/s/articleView?id=data.c360_a_redeploy_datakit_for_dg.htm&language=en_US&type=5 |
@@ -171,12 +178,13 @@ Discovery depth: 4
 | Delete a Data Graph | data.c360_a_delete_a_data_graph.htm | 2 | 1822 | https://help.salesforce.com/s/articleView?id=data.c360_a_delete_a_data_graph.htm&language=en_US&type=5 |
 | Refresh a Data Graph | data.c360_a_refresh_a_data_graph.htm | 2 | 2678 | https://help.salesforce.com/s/articleView?id=data.c360_a_refresh_a_data_graph.htm&language=en_US&type=5 |
 | Streaming Data Graphs | data.c360_a_streaming_dg.htm | 2 | 3038 | https://help.salesforce.com/s/articleView?id=data.c360_a_streaming_dg.htm&language=en_US&type=5 |
-| Manage Data Returned in Data Graphs | data.c360_a_limit_child_records_data_graph.htm | 2 | 4339 | https://help.salesforce.com/s/articleView?id=data.c360_a_limit_child_records_data_graph.htm&language=en_US&type=5 |
+| Secondary Lookup for Non-Primary-Key Lookups in Data Graphs | data.c360_a_secondary_lookup_dg.htm | 2 | 4654 | https://help.salesforce.com/s/articleView?id=data.c360_a_secondary_lookup_dg.htm&language=en_US&type=5 |
+| Manage Data Returned in Data Graphs | data.c360_a_limit_child_records_data_graph.htm | 2 | 5559 | https://help.salesforce.com/s/articleView?id=data.c360_a_limit_child_records_data_graph.htm&language=en_US&type=5 |
 | Control Data Graph Access | data.c360_a_dg_granular_gov.htm | 2 | 6247 | https://help.salesforce.com/s/articleView?id=data.c360_a_dg_granular_gov.htm&language=en_US&type=5 |
 | Record Caching and User Session Length in Real-Time Data Graphs | data.c360_a_record_caching_in_rt_data_graphs.htm | 2 | 2085 | https://help.salesforce.com/s/articleView?id=data.c360_a_record_caching_in_rt_data_graphs.htm&language=en_US&type=5 |
 | Session Extension in Real-Time Data Graphs | data.c360_a_sess_ext_data_graphs.htm | 2 | 1487 | https://help.salesforce.com/s/articleView?id=data.c360_a_sess_ext_data_graphs.htm&language=en_US&type=5 |
 | Data Graph Refresh History | data.c360_a_data_graph_refresh_history.htm | 2 | 1717 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_graph_refresh_history.htm&language=en_US&type=5 |
-| Create a Salesforce CRM Data Stream | data.c360_a_create_crm_data_stream.htm | 3 | 8880 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_crm_data_stream.htm&language=en_US&type=5 |
+| Create a Salesforce CRM Data Stream | data.c360_a_create_crm_data_stream.htm | 3 | 10758 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_crm_data_stream.htm&language=en_US&type=5 |
 | Unify Source Profiles | data.c360_a_identity_resolution_data_modeling_requirements.htm | 3 | 3597 | https://help.salesforce.com/s/articleView?id=data.c360_a_identity_resolution_data_modeling_requirements.htm&language=en_US&type=5 |
 | Create Identity Resolution Rulesets | data.c360_a_identity_resolution_ruleset_create.htm | 3 | 4855 | https://help.salesforce.com/s/articleView?id=data.c360_a_identity_resolution_ruleset_create.htm&language=en_US&type=5 |
 | Enhance Data with Insights | data.c360_a_insights.htm | 3 | 8024 | https://help.salesforce.com/s/articleView?id=data.c360_a_insights.htm&language=en_US&type=5 |
@@ -193,7 +201,7 @@ Discovery depth: 4
 | Visual Segment Creation to Data 360 | data.c360_a_create_segments_to_data_cloud.htm | 3 | 1389 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_segments_to_data_cloud.htm&language=en_US&type=5 |
 | Tableau Accelerators for Data 360 | data.c360_a_tableau_accelerators.htm | 3 | 6802 | https://help.salesforce.com/s/articleView?id=data.c360_a_tableau_accelerators.htm&language=en_US&type=5 |
 | Data 360 and Tableau Use Cases | data.c360_a_dc_for_tableau_use_cases.htm | 3 | 2386 | https://help.salesforce.com/s/articleView?id=data.c360_a_dc_for_tableau_use_cases.htm&language=en_US&type=5 |
-| Connect Data | data.c360_a_data_ingestion.htm | 3 | 3687 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_ingestion.htm&language=en_US&type=5 |
+| Connect Data | data.c360_a_data_ingestion.htm | 3 | 3234 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_ingestion.htm&language=en_US&type=5 |
 | About the Data 360 Marketing Agent | data.c360_a_marketing_agent.htm | 3 | 6423 | https://help.salesforce.com/s/articleView?id=data.c360_a_marketing_agent.htm&language=en_US&type=5 |
 | Create a Standard Segment in Data 360 | data.c360_a_create_a_segment.htm | 3 | 6985 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_a_segment.htm&language=en_US&type=5 |
 | Create a Real-Time Segment | data.c360_a_create_a_realtime_segment.htm | 3 | 1833 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_a_realtime_segment.htm&language=en_US&type=5 |
@@ -202,15 +210,15 @@ Discovery depth: 4
 | Create a Segment from a Data Kit | data.c360_a_create_segment_from_data_kit.htm | 3 | 1985 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_segment_from_data_kit.htm&language=en_US&type=5 |
 | Segment Canvas | data.c360_a_segment_canvas_interface.htm | 3 | 10509 | https://help.salesforce.com/s/articleView?id=data.c360_a_segment_canvas_interface.htm&language=en_US&type=5 |
 | Troubleshoot Segment Errors | data.c360_a_segmentation_troubleshooting.htm | 3 | 3981 | https://help.salesforce.com/s/articleView?id=data.c360_a_segmentation_troubleshooting.htm&language=en_US&type=5 |
-| Segmentation Filter Examples | data.c360_a_examples_of_segmentation_filters.htm | 3 | 2302 | https://help.salesforce.com/s/articleView?id=data.c360_a_examples_of_segmentation_filters.htm&language=en_US&type=5 |
+| Segmentation Filter Examples | data.c360_a_examples_of_segmentation_filters.htm | 3 | 2566 | https://help.salesforce.com/s/articleView?id=data.c360_a_examples_of_segmentation_filters.htm&language=en_US&type=5 |
 | Einstein Segments in Data 360 | data.c360_a_create_segment_einstein.htm | 3 | 4149 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_segment_einstein.htm&language=en_US&type=5 |
-| Billing Considerations for Segmentation | data.c360_a_billing_considerations_for_segmentation.htm | 3 | 9228 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_segmentation.htm&language=en_US&type=5 |
+| Billing Considerations for Segmentation | data.c360_a_billing_considerations_for_segmentation.htm | 3 | 9449 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_segmentation.htm&language=en_US&type=5 |
 | Use AI Models | data.c360_a_ai_use_ai_models.htm | 3 | 5250 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_use_ai_models.htm&language=en_US&type=5 |
 | Glossary for Predictive AI | data.c360_a_ai_glossary.htm | 3 | 22786 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_glossary.htm&language=en_US&type=5 |
 | Data 360 Features and Learning Path | data.c360_a_customer360_lm.htm | 3 | 55632 | https://help.salesforce.com/s/articleView?id=data.c360_a_customer360_lm.htm&language=en_US&type=5 |
 | Unify Source Profiles | data.c360_a_identity_resolution_unify_source_profiles.htm | 3 | 3597 | https://help.salesforce.com/s/articleView?id=data.c360_a_identity_resolution_unify_source_profiles.htm&language=en_US&type=5 |
 | Activate Marketing Cloud Data Extensions to Paid Media Channels | data.c360_a_mce_migration.htm | 3 | 3087 | https://help.salesforce.com/s/articleView?id=data.c360_a_mce_migration.htm&language=en_US&type=5 |
-| Enrich Your Org with 360 Data and Insights | data.c360_a_enrich_your_org_with_data_and_insights.htm | 3 | 13124 | https://help.salesforce.com/s/articleView?id=data.c360_a_enrich_your_org_with_data_and_insights.htm&language=en_US&type=5 |
+| Enrich Your Org with 360 Data and Insights | data.c360_a_enrich_your_org_with_data_and_insights.htm | 3 | 13430 | https://help.salesforce.com/s/articleView?id=data.c360_a_enrich_your_org_with_data_and_insights.htm&language=en_US&type=5 |
 | Ingest Google Analytics into Data Cloud | data.c360_a_ingest_google_analytics_data_into_datacloud.htm | 3 | 5455 | https://help.salesforce.com/s/articleView?id=data.c360_a_ingest_google_analytics_data_into_datacloud.htm&language=en_US&type=5 |
 | Ingest Lead Ad Data into Data Cloud | data.c360_a_sp_leads.htm | 3 | 4896 | https://help.salesforce.com/s/articleView?id=data.c360_a_sp_leads.htm&language=en_US&type=5 |
 | Consolidate Customer Service Data for Improved Support | data.c360_a_service_cloud_guide.htm | 3 | 3507 | https://help.salesforce.com/s/articleView?id=data.c360_a_service_cloud_guide.htm&language=en_US&type=5 |
@@ -225,12 +233,12 @@ Discovery depth: 4
 | Identity Resolution Ruleset Processing Results | data.c360_a_resolution_summary.htm | 3 | 3373 | https://help.salesforce.com/s/articleView?id=data.c360_a_resolution_summary.htm&language=en_US&type=5 |
 | Change the Category of a Data Model Object | data.c360_a_change_data_model_object_category.htm | 3 | 2036 | https://help.salesforce.com/s/articleView?id=data.c360_a_change_data_model_object_category.htm&language=en_US&type=5 |
 | Migrate Users from a Customer Data Platform License to a Data Cloud License | data.c360_a_license_update_perm_set_migration.htm | 3 | 2164 | https://help.salesforce.com/s/articleView?id=data.c360_a_license_update_perm_set_migration.htm&language=en_US&type=5 |
-| Convert a Data Cloud Home Org to a Data Cloud One Companion Org | data.c360_a_prepare_home_org_for_dcone.htm | 3 | 2275 | https://help.salesforce.com/s/articleView?id=data.c360_a_prepare_home_org_for_dcone.htm&language=en_US&type=5 |
 | Set Up a Data Cloud One Companion Connection | data.c360_a_companion_connection_setup.htm | 3 | 6867 | https://help.salesforce.com/s/articleView?id=data.c360_a_companion_connection_setup.htm&language=en_US&type=5 |
 | Monitor Data 360 Companion Connections | data.c360_a_data_cloud_one_monitoring.htm | 3 | 1542 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_one_monitoring.htm&language=en_US&type=5 |
-| Delete a Companion Connection | data.c360_a_companion_connection_delete.htm | 3 | 1762 | https://help.salesforce.com/s/articleView?id=data.c360_a_companion_connection_delete.htm&language=en_US&type=5 |
-| Resolve Connection Errors in Data Cloud One Sandbox Orgs | data.c360_a_resolve_connection_errors_in_a_dcone_sandbox.htm | 3 | 2520 | https://help.salesforce.com/s/articleView?id=data.c360_a_resolve_connection_errors_in_a_dcone_sandbox.htm&language=en_US&type=5 |
 | Access Data Cloud One from a Companion Org | data.c360_a_data_cloud_one_app.htm | 3 | 1996 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_one_app.htm&language=en_US&type=5 |
+| Data Cloud One in Sandbox Environments | data.c360_a_data_cloud_one_sandbox.htm | 3 | 1953 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_one_sandbox.htm&language=en_US&type=5 |
+| Delete a Companion Connection | data.c360_a_companion_connection_delete.htm | 3 | 1762 | https://help.salesforce.com/s/articleView?id=data.c360_a_companion_connection_delete.htm&language=en_US&type=5 |
+| Convert a Data Cloud Home Org to a Data Cloud One Companion Org | data.c360_a_prepare_home_org_for_dcone.htm | 3 | 2275 | https://help.salesforce.com/s/articleView?id=data.c360_a_prepare_home_org_for_dcone.htm&language=en_US&type=5 |
 | Ingest and Model Digital Identifiers for JSON-based External Activation Targets | data.c360_a_map_digital_identifiers_activation_toolkit.htm | 3 | 7866 | https://help.salesforce.com/s/articleView?id=data.c360_a_map_digital_identifiers_activation_toolkit.htm&language=en_US&type=5 |
 | Create an External Platform Activation Target | data.c360_a_create_external_activation_platform_activation_target.htm | 3 | 4115 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_external_activation_platform_activation_target.htm&language=en_US&type=5 |
 | Create an Activation for an External Platform | data.c360_a_create_external_activation_platform_activations.htm | 3 | 7222 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_external_activation_platform_activations.htm&language=en_US&type=5 |
@@ -238,57 +246,59 @@ Discovery depth: 4
 | Create a File Storage Activation Target | data.c360_a_create_cloud_file_storage_activation_target.htm | 3 | 7057 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_cloud_file_storage_activation_target.htm&language=en_US&type=5 |
 | Create a Microsoft Azure Container SAS Token | data.c360_a_create_an_azure_container_sas_token.htm | 3 | 1853 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_an_azure_container_sas_token.htm&language=en_US&type=5 |
 | IP Addresses Used by Data 360 Services | data.c360_a_data_cloud_ip_address_allowlist.htm | 3 | 8370 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_ip_address_allowlist.htm&language=en_US&type=5 |
-| Billing Considerations for Document AI | data.c360_a_document_ai_billing_considerations.htm | 3 | 11176 | https://help.salesforce.com/s/articleView?id=data.c360_a_document_ai_billing_considerations.htm&language=en_US&type=5 |
+| SmartFill for Document AI | data.c360_a_document_ai_smartfill.htm | 3 | 6260 | https://help.salesforce.com/s/articleView?id=data.c360_a_document_ai_smartfill.htm&language=en_US&type=5 |
+| Billing Considerations for Document AI | data.c360_a_document_ai_billing_considerations.htm | 3 | 11272 | https://help.salesforce.com/s/articleView?id=data.c360_a_document_ai_billing_considerations.htm&language=en_US&type=5 |
 | Create a Document Schema Configuration Using Auto-Extraction | data.c360_a_document_ai_new_config.htm | 3 | 4488 | https://help.salesforce.com/s/articleView?id=data.c360_a_document_ai_new_config.htm&language=en_US&type=5 |
 | Create a Document Schema Configuration Manually | data.c360_a_document_ai_new_config_manual.htm | 3 | 4933 | https://help.salesforce.com/s/articleView?id=data.c360_a_document_ai_new_config_manual.htm&language=en_US&type=5 |
 | Create a Document Schema Configuration Without a Source Object | data.c360_a_document_ai_new_config_no_source.htm | 3 | 4777 | https://help.salesforce.com/s/articleView?id=data.c360_a_document_ai_new_config_no_source.htm&language=en_US&type=5 |
-| Manage Document AI Configurations | data.c360_a_document_ai_manage_configs.htm | 3 | 5069 | https://help.salesforce.com/s/articleView?id=data.c360_a_document_ai_manage_configs.htm&language=en_US&type=5 |
+| Manage Document AI Configurations | data.c360_a_document_ai_manage_configs.htm | 3 | 5828 | https://help.salesforce.com/s/articleView?id=data.c360_a_document_ai_manage_configs.htm&language=en_US&type=5 |
 | Document AI Example Schemas | data.c360_a_document_ai_schema_ref.htm | 3 | 8236 | https://help.salesforce.com/s/articleView?id=data.c360_a_document_ai_schema_ref.htm&language=en_US&type=5 |
 | Enable Notebook AI For Data Spaces and Users | data.c360_a_notebook_ai_custom_user_perm.htm | 3 | 5145 | https://help.salesforce.com/s/articleView?id=data.c360_a_notebook_ai_custom_user_perm.htm&language=en_US&type=5 |
 | Enable Notebook AI Web Access | data.c360_a_notebook_ai_web_access.htm | 3 | 2579 | https://help.salesforce.com/s/articleView?id=data.c360_a_notebook_ai_web_access.htm&language=en_US&type=5 |
 | Generate Research Reports with Deep Research | data.c360_a_notebook_ai_deep_research.htm | 3 | 3236 | https://help.salesforce.com/s/articleView?id=data.c360_a_notebook_ai_deep_research.htm&language=en_US&type=5 |
 | Manage AI Notebooks | data.c360_a_notebook_ai_manage_notebooks.htm | 3 | 4421 | https://help.salesforce.com/s/articleView?id=data.c360_a_notebook_ai_manage_notebooks.htm&language=en_US&type=5 |
-| Billing Considerations for Notebook AI | data.c360_a_notebookai_billing_considerations.htm | 3 | 14014 | https://help.salesforce.com/s/articleView?id=data.c360_a_notebookai_billing_considerations.htm&language=en_US&type=5 |
+| Billing Considerations for Notebook AI | data.c360_a_notebookai_billing_considerations.htm | 3 | 14062 | https://help.salesforce.com/s/articleView?id=data.c360_a_notebookai_billing_considerations.htm&language=en_US&type=5 |
 | Troubleshoot Notebook AI Errors | data.c360_a_notebook_ai_troubleshooting.htm | 3 | 1671 | https://help.salesforce.com/s/articleView?id=data.c360_a_notebook_ai_troubleshooting.htm&language=en_US&type=5 |
 | Create an Intelligent Context Configuration | data.c360_a_intelligent_context_create_configuration.htm | 3 | 10350 | https://help.salesforce.com/s/articleView?id=data.c360_a_intelligent_context_create_configuration.htm&language=en_US&type=5 |
 | Billing Considerations for Intelligent Context | data.c360_a_billing_considerations_for_intelligent_context.htm | 3 | 4336 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_intelligent_context.htm&language=en_US&type=5 |
 | Docling Parser | data.c360_a_docling_parser.htm | 3 | 5345 | https://help.salesforce.com/s/articleView?id=data.c360_a_docling_parser.htm&language=en_US&type=5 |
 | Retrieval Response with Enriched Search Index | data.c360_a_retrieval_response_enriched_index.htm | 3 | 3798 | https://help.salesforce.com/s/articleView?id=data.c360_a_retrieval_response_enriched_index.htm&language=en_US&type=5 |
-| Metadata Extraction and Refresh | data.c360_a_metadata_ext_rfsh.htm | 3 | 1856 | https://help.salesforce.com/s/articleView?id=data.c360_a_metadata_ext_rfsh.htm&language=en_US&type=5 |
+| Metadata Extraction and Refresh | data.c360_a_metadata_ext_rfsh.htm | 3 | 1944 | https://help.salesforce.com/s/articleView?id=data.c360_a_metadata_ext_rfsh.htm&language=en_US&type=5 |
 | Metadata Grounding Capabilities | data.c360_a_metadata_grounding_capabilities.htm | 3 | 2060 | https://help.salesforce.com/s/articleView?id=data.c360_a_metadata_grounding_capabilities.htm&language=en_US&type=5 |
-| Turn On Salesforce Catalog | data.c360_a_sf_catalog_enable.htm | 3 | 3035 | https://help.salesforce.com/s/articleView?id=data.c360_a_sf_catalog_enable.htm&language=en_US&type=5 |
-| Salesforce Catalog Considerations | data.c360_a_catalog_considerations.htm | 3 | 1438 | https://help.salesforce.com/s/articleView?id=data.c360_a_catalog_considerations.htm&language=en_US&type=5 |
+| Turn On Salesforce Catalog | data.c360_a_sf_catalog_enable.htm | 3 | 3531 | https://help.salesforce.com/s/articleView?id=data.c360_a_sf_catalog_enable.htm&language=en_US&type=5 |
+| Salesforce Catalog Considerations | data.c360_a_catalog_considerations.htm | 3 | 1720 | https://help.salesforce.com/s/articleView?id=data.c360_a_catalog_considerations.htm&language=en_US&type=5 |
 | Troubleshoot Salesforce Catalog Errors | data.c360_a_sf_catalog_troubleshooting.htm | 3 | 1510 | https://help.salesforce.com/s/articleView?id=data.c360_a_sf_catalog_troubleshooting.htm&language=en_US&type=5 |
-| Billing Considerations for Salesforce Catalog | data.c360_a_salesforce_catalog_billing_considerations.htm | 3 | 7348 | https://help.salesforce.com/s/articleView?id=data.c360_a_salesforce_catalog_billing_considerations.htm&language=en_US&type=5 |
+| Billing Considerations for Salesforce Catalog | data.c360_a_salesforce_catalog_billing_considerations.htm | 3 | 7569 | https://help.salesforce.com/s/articleView?id=data.c360_a_salesforce_catalog_billing_considerations.htm&language=en_US&type=5 |
 | Considerations for Using Multiple Currencies in Data Cloud | data.c360_a_multi_currency_considerations.htm | 3 | 3209 | https://help.salesforce.com/s/articleView?id=data.c360_a_multi_currency_considerations.htm&language=en_US&type=5 |
-| Billing Considerations for Multi-Currency Usage | data.c360_a_billing_considerations_for_multi_currency.htm | 3 | 3852 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_multi_currency.htm&language=en_US&type=5 |
+| Billing Considerations for Multi-Currency Usage | data.c360_a_billing_considerations_for_multi_currency.htm | 3 | 4281 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_multi_currency.htm&language=en_US&type=5 |
 | Review Currencies Connection Status in Data Cloud | data.c360_a_multi_currency_view_status.htm | 3 | 1633 | https://help.salesforce.com/s/articleView?id=data.c360_a_multi_currency_view_status.htm&language=en_US&type=5 |
 | Disable a Currency Connection in Data Cloud | data.c360_a_multi_currency_disable.htm | 3 | 1866 | https://help.salesforce.com/s/articleView?id=data.c360_a_multi_currency_disable.htm&language=en_US&type=5 |
 | Segment Time Zone | data.c360_a_update_segment_time_zone.htm | 3 | 5048 | https://help.salesforce.com/s/articleView?id=data.c360_a_update_segment_time_zone.htm&language=en_US&type=5 |
 | Vector Search Query Expressions and Pre-Filtering | data.c360_a_search_index_query_prefilters.htm | 3 | 4743 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_query_prefilters.htm&language=en_US&type=5 |
 | Hybrid Search Query Expressions for Autodrop | data.c360_a_hybridsearch_autodrop_query.htm | 3 | 3869 | https://help.salesforce.com/s/articleView?id=data.c360_a_hybridsearch_autodrop_query.htm&language=en_US&type=5 |
 | Data Kits | data.c360_a_data_package_kits.htm | 3 | 5106 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_package_kits.htm&language=en_US&type=5 |
-| Ingest File Attachments from Salesforce CRM Objects into Data 360 | data.c360_a_unstructured_data_connect_content_document.htm | 3 | 16875 | https://help.salesforce.com/s/articleView?id=data.c360_a_unstructured_data_connect_content_document.htm&language=en_US&type=5 |
+| Ingest File Attachments from Salesforce CRM Objects into Data 360 | data.c360_a_unstructured_data_connect_content_document.htm | 3 | 16955 | https://help.salesforce.com/s/articleView?id=data.c360_a_unstructured_data_connect_content_document.htm&language=en_US&type=5 |
 | Monitor the Status of Unstructured Connectors Data Ingestion | data.c360_a_monitor_the_status_of_unstructured_connectors_data_ingestion.htm | 3 | 2004 | https://help.salesforce.com/s/articleView?id=data.c360_a_monitor_the_status_of_unstructured_connectors_data_ingestion.htm&language=en_US&type=5 |
-| Billing Considerations for Data Federation | data.c360_a_billing_considerations_for_data_federation.htm | 3 | 12394 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_federation.htm&language=en_US&type=5 |
-| Zero Copy Data Federation | data.c360_a_byol_data_federation.htm | 3 | 4460 | https://help.salesforce.com/s/articleView?id=data.c360_a_byol_data_federation.htm&language=en_US&type=5 |
+| Billing Considerations for Data Federation | data.c360_a_billing_considerations_for_data_federation.htm | 3 | 13044 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_federation.htm&language=en_US&type=5 |
+| Zero Copy Data Federation | data.c360_a_byol_data_federation.htm | 3 | 4450 | https://help.salesforce.com/s/articleView?id=data.c360_a_byol_data_federation.htm&language=en_US&type=5 |
 | Retriever Support in Data Cloud One | data.c360_a_ai_retriever_data_cloud_one.htm | 3 | 3190 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever_data_cloud_one.htm&language=en_US&type=5 |
 | Get Trusted AI Responses with Retriever Citations | data.c360_a_ai_citations_retriever.htm | 3 | 4041 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_citations_retriever.htm&language=en_US&type=5 |
 | Manage Retrievers | data.c360_a_ai_retriever_version.htm | 3 | 3613 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever_version.htm&language=en_US&type=5 |
 | Customize, Test, and Validate Retrievers with Retriever Playground | data.c360_a_ai_retriever_test.htm | 3 | 5006 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever_test.htm&language=en_US&type=5 |
-| Retriever Filters Reference | data.c360_a_retriever_filter_reference.htm | 3 | 3357 | https://help.salesforce.com/s/articleView?id=data.c360_a_retriever_filter_reference.htm&language=en_US&type=5 |
+| Retriever Filters Reference | data.c360_a_retriever_filter_reference.htm | 3 | 3728 | https://help.salesforce.com/s/articleView?id=data.c360_a_retriever_filter_reference.htm&language=en_US&type=5 |
 | Configure a Key Qualifier Field | data.c360_a_add_or_view_key_qualifier.htm | 3 | 3327 | https://help.salesforce.com/s/articleView?id=data.c360_a_add_or_view_key_qualifier.htm&language=en_US&type=5 |
-| Billing Considerations for Data Graphs | data.c360_a_billing_considerations_for_data_graphs.htm | 3 | 12715 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_graphs.htm&language=en_US&type=5 |
+| Billing Considerations for Data Graphs | data.c360_a_billing_considerations_for_data_graphs.htm | 3 | 14250 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_graphs.htm&language=en_US&type=5 |
+| Enable Non-Primary-Key Lookups with Secondary lookup | data.c360_enable_nonpk_sec_lookup_dg.htm | 3 | 2387 | https://help.salesforce.com/s/articleView?id=data.c360_enable_nonpk_sec_lookup_dg.htm&language=en_US&type=5 |
 | Applying Filters in the Data Graph | data.c360_a_apply_filters_dg.htm | 3 | 2024 | https://help.salesforce.com/s/articleView?id=data.c360_a_apply_filters_dg.htm&language=en_US&type=5 |
 | Reapply Tags for a Data Graph | data.c360_a_dg_reapply_tags.htm | 3 | 1507 | https://help.salesforce.com/s/articleView?id=data.c360_a_dg_reapply_tags.htm&language=en_US&type=5 |
 | Data Drift in High-Frequency Data Graph Refreshes | data.c360_a_dg_data_drift.htm | 3 | 2592 | https://help.salesforce.com/s/articleView?id=data.c360_a_dg_data_drift.htm&language=en_US&type=5 |
 | CRM Connector Streaming | data.c360_a_crm_connector_streaming.htm | 4 | 3549 | https://help.salesforce.com/s/articleView?id=data.c360_a_crm_connector_streaming.htm&language=en_US&type=5 |
+| Store or Remove Deleted CRM Connector Data Stream Records | data.c360_a_crm_store_deleted_data_stream_records.htm | 4 | 3988 | https://help.salesforce.com/s/articleView?id=data.c360_a_crm_store_deleted_data_stream_records.htm&language=en_US&type=5 |
+| Object Support for CRM Data Streams | data.c360_a_crm_unsupported_objects_types.htm | 4 | 23195 | https://help.salesforce.com/s/articleView?id=data.c360_a_crm_unsupported_objects_types.htm&language=en_US&type=5 |
 | Category | data.c360_a_category.htm | 4 | 5895 | https://help.salesforce.com/s/articleView?id=data.c360_a_category.htm&language=en_US&type=5 |
-| Set Up a CRM Salesforce Org Connection | data.c360_a_set_up_crm_connection.htm | 4 | 7308 | https://help.salesforce.com/s/articleView?id=data.c360_a_set_up_crm_connection.htm&language=en_US&type=5 |
+| Set Up a CRM Salesforce Org Connection | data.c360_a_set_up_crm_connection.htm | 4 | 8147 | https://help.salesforce.com/s/articleView?id=data.c360_a_set_up_crm_connection.htm&language=en_US&type=5 |
 | Data Stream Schedule in Data 360 | data.c360_a_data_stream_schedule.htm | 4 | 7201 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_stream_schedule.htm&language=en_US&type=5 |
 | Disable or Re-enable Salesforce CRM Connector Data Stream Fields | data.c360_a_crm_disable_or_reenable_data_stream_field.htm | 4 | 4717 | https://help.salesforce.com/s/articleView?id=data.c360_a_crm_disable_or_reenable_data_stream_field.htm&language=en_US&type=5 |
-| Store or Remove Deleted CRM Connector Data Stream Records | data.c360_a_crm_store_deleted_data_stream_records.htm | 4 | 3988 | https://help.salesforce.com/s/articleView?id=data.c360_a_crm_store_deleted_data_stream_records.htm&language=en_US&type=5 |
-| Object Support for CRM Data Streams | data.c360_a_crm_unsupported_objects_types.htm | 4 | 22268 | https://help.salesforce.com/s/articleView?id=data.c360_a_crm_unsupported_objects_types.htm&language=en_US&type=5 |
 | About Identity Resolution | data.c360_a_identity_resolution.htm | 4 | 4194 | https://help.salesforce.com/s/articleView?id=data.c360_a_identity_resolution.htm&language=en_US&type=5 |
 | Profile Unification Types | data.c360_a_identity_resolution_unification_types.htm | 4 | 1651 | https://help.salesforce.com/s/articleView?id=data.c360_a_identity_resolution_unification_types.htm&language=en_US&type=5 |
 | Identity Resolution Rulesets | data.c360_a_identity_resolution_ruleset.htm | 4 | 2973 | https://help.salesforce.com/s/articleView?id=data.c360_a_identity_resolution_ruleset.htm&language=en_US&type=5 |
@@ -296,9 +306,9 @@ Discovery depth: 4
 | Filter Source Records for Identity Resolution | data.c360_a_identity_resolution_filter_records.htm | 4 | 2407 | https://help.salesforce.com/s/articleView?id=data.c360_a_identity_resolution_filter_records.htm&language=en_US&type=5 |
 | Delete an Identity Resolution Ruleset | data.c360_a_identity_resolution_deletion.htm | 4 | 1045 | https://help.salesforce.com/s/articleView?id=data.c360_a_identity_resolution_deletion.htm&language=en_US&type=5 |
 | Configure Identity Resolution Match Rules | data.c360_a_match_rules_configure.htm | 4 | 3583 | https://help.salesforce.com/s/articleView?id=data.c360_a_match_rules_configure.htm&language=en_US&type=5 |
-| Billing Considerations for Insights | data.c360_a_billing_considerations_for_insights.htm | 4 | 8598 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_insights.htm&language=en_US&type=5 |
-| Authoring Methods for Insights | data.c360_a_authoring_methods_for_insights.htm | 4 | 2868 | https://help.salesforce.com/s/articleView?id=data.c360_a_authoring_methods_for_insights.htm&language=en_US&type=5 |
-| Authoring Considerations for Insights | data.c360_a_insights_considerations.htm | 4 | 2580 | https://help.salesforce.com/s/articleView?id=data.c360_a_insights_considerations.htm&language=en_US&type=5 |
+| Billing Considerations for Insights | data.c360_a_billing_considerations_for_insights.htm | 4 | 8983 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_insights.htm&language=en_US&type=5 |
+| Authoring Methods for Insights | data.c360_a_authoring_methods_for_insights.htm | 4 | 2825 | https://help.salesforce.com/s/articleView?id=data.c360_a_authoring_methods_for_insights.htm&language=en_US&type=5 |
+| Authoring Considerations for Insights | data.c360_a_insights_considerations.htm | 4 | 2805 | https://help.salesforce.com/s/articleView?id=data.c360_a_insights_considerations.htm&language=en_US&type=5 |
 | Managing Insights | data.c360_a_managing_insights.htm | 4 | 2531 | https://help.salesforce.com/s/articleView?id=data.c360_a_managing_insights.htm&language=en_US&type=5 |
 | Get Started with Data Governance | data.c360_a_getting_started_data_gov.htm | 4 | 4057 | https://help.salesforce.com/s/articleView?id=data.c360_a_getting_started_data_gov.htm&language=en_US&type=5 |
 | Policy-Based Governance in Data 360 | data.c360_a_policy_based_governance_dg.htm | 4 | 4317 | https://help.salesforce.com/s/articleView?id=data.c360_a_policy_based_governance_dg.htm&language=en_US&type=5 |
@@ -313,23 +323,22 @@ Discovery depth: 4
 | Fully Qualified Keys | data.c360_a_fully_qualified_keys.htm | 4 | 3321 | https://help.salesforce.com/s/articleView?id=data.c360_a_fully_qualified_keys.htm&language=en_US&type=5 |
 | Data Model Concepts | data.c360_a_understanding_and_using_the_data_model.htm | 4 | 2155 | https://help.salesforce.com/s/articleView?id=data.c360_a_understanding_and_using_the_data_model.htm&language=en_US&type=5 |
 | Data Object Concepts and Schema in Data 360 | data.c360_a_schema_setup_concepts.htm | 4 | 4085 | https://help.salesforce.com/s/articleView?id=data.c360_a_schema_setup_concepts.htm&language=en_US&type=5 |
-| Data Sources in Data 360 | data.c360_a_connectors.htm | 4 | 2482 | https://help.salesforce.com/s/articleView?id=data.c360_a_connectors.htm&language=en_US&type=5 |
+| Data Sources in Data 360 | data.c360_a_connectors.htm | 4 | 2472 | https://help.salesforce.com/s/articleView?id=data.c360_a_connectors.htm&language=en_US&type=5 |
 | Data Streams in Data 360 | data.c360_a_data_streams.htm | 4 | 6770 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_streams.htm&language=en_US&type=5 |
-| Private Connect for Data 360 | data.c360_a_private_connect_data_cloud.htm | 4 | 7093 | https://help.salesforce.com/s/articleView?id=data.c360_a_private_connect_data_cloud.htm&language=en_US&type=5 |
 | Date and Datetime Formats | data.c360_a_data_types_and_date_formats.htm | 4 | 6305 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_types_and_date_formats.htm&language=en_US&type=5 |
 | Supported File Formats in Data 360 | data.c360_a_supported_file_formats.htm | 4 | 3920 | https://help.salesforce.com/s/articleView?id=data.c360_a_supported_file_formats.htm&language=en_US&type=5 |
 | Build a Segment by Describing It | data.c360_a_marketing_agent_build_segment.htm | 4 | 8121 | https://help.salesforce.com/s/articleView?id=data.c360_a_marketing_agent_build_segment.htm&language=en_US&type=5 |
 | Add Filters to a Segment | data.c360_a_marketing_agent_add_filters.htm | 4 | 3069 | https://help.salesforce.com/s/articleView?id=data.c360_a_marketing_agent_add_filters.htm&language=en_US&type=5 |
 | Data 360 Marketing Agent Considerations and Troubleshooting | data.c360_a_marketing_agent_considerations.htm | 4 | 5930 | https://help.salesforce.com/s/articleView?id=data.c360_a_marketing_agent_considerations.htm&language=en_US&type=5 |
-| Enable Data 360 Data Q&A Agent | data.c360_a_enable_data_qna_agent.htm | 4 | 3619 | https://help.salesforce.com/s/articleView?id=data.c360_a_enable_data_qna_agent.htm&language=en_US&type=5 |
+| Enable Data 360 Data Q&A Agent | data.c360_a_enable_data_qna_agent.htm | 4 | 3588 | https://help.salesforce.com/s/articleView?id=data.c360_a_enable_data_qna_agent.htm&language=en_US&type=5 |
 | Segment On | data.c360_a_segment_on.htm | 4 | 3036 | https://help.salesforce.com/s/articleView?id=data.c360_a_segment_on.htm&language=en_US&type=5 |
 | Manage Data 360 Segment Schedules | data.c360_a_manage_segment_schedules.htm | 4 | 4870 | https://help.salesforce.com/s/articleView?id=data.c360_a_manage_segment_schedules.htm&language=en_US&type=5 |
 | Publish a Segment in Data 360 | data.c360_a_publish_segment.htm | 4 | 3669 | https://help.salesforce.com/s/articleView?id=data.c360_a_publish_segment.htm&language=en_US&type=5 |
 | Segment Membership Data Model Object | data.c360_a_segment_membership_data.htm | 4 | 2778 | https://help.salesforce.com/s/articleView?id=data.c360_a_segment_membership_data.htm&language=en_US&type=5 |
 | Edit a Segment | data.c360_a_edit_segment.htm | 4 | 2337 | https://help.salesforce.com/s/articleView?id=data.c360_a_edit_segment.htm&language=en_US&type=5 |
 | Data Subject Rights | data.c360_a_data_subject_rights.htm | 4 | 2700 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_subject_rights.htm&language=en_US&type=5 |
-| Segment Your Data with Attributes | data.c360_a_segmentation_interface.htm | 4 | 9070 | https://help.salesforce.com/s/articleView?id=data.c360_a_segmentation_interface.htm&language=en_US&type=5 |
-| Filtering Using Containers and Attributes | data.c360_a_container_basics.htm | 4 | 6633 | https://help.salesforce.com/s/articleView?id=data.c360_a_container_basics.htm&language=en_US&type=5 |
+| Segment Your Data with Attributes | data.c360_a_segmentation_interface.htm | 4 | 8888 | https://help.salesforce.com/s/articleView?id=data.c360_a_segmentation_interface.htm&language=en_US&type=5 |
+| Filtering Using Containers and Attributes | data.c360_a_container_basics.htm | 4 | 6961 | https://help.salesforce.com/s/articleView?id=data.c360_a_container_basics.htm&language=en_US&type=5 |
 | Approximate Segment Population | data.c360_a_approximate_segment_population.htm | 4 | 1979 | https://help.salesforce.com/s/articleView?id=data.c360_a_approximate_segment_population.htm&language=en_US&type=5 |
 | Segmentation Operators in Data 360 | data.c360_a_datatype_expression_operators.htm | 4 | 10987 | https://help.salesforce.com/s/articleView?id=data.c360_a_datatype_expression_operators.htm&language=en_US&type=5 |
 | Use Value Suggestions in Segmentation | data.c360_a_suggested_values_in_segments.htm | 4 | 2993 | https://help.salesforce.com/s/articleView?id=data.c360_a_suggested_values_in_segments.htm&language=en_US&type=5 |
@@ -337,7 +346,7 @@ Discovery depth: 4
 | Multiple Marketing Cloud Engagement Business Units in Segments | data.c360_a_business_units_in_segments.htm | 4 | 946 | https://help.salesforce.com/s/articleView?id=data.c360_a_business_units_in_segments.htm&language=en_US&type=5 |
 | Data Mapping | data.c360_a_data_mapping.htm | 4 | 4170 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_mapping.htm&language=en_US&type=5 |
 | Using Consent Preferences in Segmentation | data.c360_a_using_consent_preferences_in_segmentation.htm | 4 | 1572 | https://help.salesforce.com/s/articleView?id=data.c360_a_using_consent_preferences_in_segmentation.htm&language=en_US&type=5 |
-| Calculated Insights in Segmentation | data.c360_a_calculated_insights_in_segments.htm | 4 | 4064 | https://help.salesforce.com/s/articleView?id=data.c360_a_calculated_insights_in_segments.htm&language=en_US&type=5 |
+| Calculated Insights in Segmentation | data.c360_a_calculated_insights_in_segments.htm | 4 | 5243 | https://help.salesforce.com/s/articleView?id=data.c360_a_calculated_insights_in_segments.htm&language=en_US&type=5 |
 | Data Objects in Data 360 | data.c360_a_data_lake_objects.htm | 4 | 2052 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_lake_objects.htm&language=en_US&type=5 |
 | Data Model Objects (DMOs) | data.c360_a_data_model_objects.htm | 4 | 2793 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_model_objects.htm&language=en_US&type=5 |
 | Sales and Order Filters | data.c360_a_b2c_commerce_engagement_filters.htm | 4 | 1338 | https://help.salesforce.com/s/articleView?id=data.c360_a_b2c_commerce_engagement_filters.htm&language=en_US&type=5 |
@@ -347,14 +356,15 @@ Discovery depth: 4
 | Loyalty Filters | data.c360_a_miscellaneous_filters.htm | 4 | 7966 | https://help.salesforce.com/s/articleView?id=data.c360_a_miscellaneous_filters.htm&language=en_US&type=5 |
 | Purchases Filters | data.c360_a_purchases_filters.htm | 4 | 8199 | https://help.salesforce.com/s/articleView?id=data.c360_a_purchases_filters.htm&language=en_US&type=5 |
 | SMS Engagement Filters | data.c360_a_sms_engagement_filters.htm | 4 | 3964 | https://help.salesforce.com/s/articleView?id=data.c360_a_sms_engagement_filters.htm&language=en_US&type=5 |
+| Sequential Filter Examples | data.c360_a_sequential_filter_examples.htm | 4 | 1537 | https://help.salesforce.com/s/articleView?id=data.c360_a_sequential_filter_examples.htm&language=en_US&type=5 |
 | Marketing Cloud Engagement Data Bundle Information | data.c360_a_mc_bundle_data_categories.htm | 4 | 3090 | https://help.salesforce.com/s/articleView?id=data.c360_a_mc_bundle_data_categories.htm&language=en_US&type=5 |
 | Set Up Your Data for Einstein Segments in Data 360 | data.c360_a_create_segment_einstein_setup.htm | 4 | 2076 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_segment_einstein_setup.htm&language=en_US&type=5 |
 | Enable Einstein Segments in Data 360 | data.c360_a_create_segment_einstein_enable.htm | 4 | 2146 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_segment_einstein_enable.htm&language=en_US&type=5 |
 | Create an Einstein Segment in Data 360 | data.c360_a_create_segment_einstein_create.htm | 4 | 4443 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_segment_einstein_create.htm&language=en_US&type=5 |
 | How to Write a Good Prompt for Einstein Segments in Data 360 | data.c360_a_create_segment_einstein_prompts.htm | 4 | 2560 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_segment_einstein_prompts.htm&language=en_US&type=5 |
 | Improve Your Einstein Segment Creation Results in Data 360 | data.c360_a_create_segment_einstein_improve.htm | 4 | 2085 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_segment_einstein_improve.htm&language=en_US&type=5 |
-| Data Services Billable Usage Types for Data 360 | sf.c360_a_data_usage_types.htm | 4 | 13774 | https://help.salesforce.com/s/articleView?id=sf.c360_a_data_usage_types.htm&language=en_US&type=5 |
-| Billing Considerations for Predictive AI | data.c360_a_ai_usage_inference.htm | 4 | 4984 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_usage_inference.htm&language=en_US&type=5 |
+| Data Services Billable Usage Types for Data 360 | sf.c360_a_data_usage_types.htm | 4 | 13951 | https://help.salesforce.com/s/articleView?id=sf.c360_a_data_usage_types.htm&language=en_US&type=5 |
+| Billing Considerations for Predictive AI | data.c360_a_ai_usage_inference.htm | 4 | 5205 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_usage_inference.htm&language=en_US&type=5 |
 | Set Up AI Models | data.c360_a_ai_license_perms.htm | 4 | 2917 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_license_perms.htm&language=en_US&type=5 |
 | Create, Connect, and Activate Models | data.c360_a_ai_create_connect_activate_models.htm | 4 | 5919 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_create_connect_activate_models.htm&language=en_US&type=5 |
 | Manage Models | data.c360_a_ai_mm_manage_models.htm | 4 | 2159 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_mm_manage_models.htm&language=en_US&type=5 |
@@ -363,7 +373,7 @@ Discovery depth: 4
 | Use Case: Enhance Paid Media Campaigns with First-Party Data | data.c360_a_mce_migration_configure.htm | 4 | 6087 | https://help.salesforce.com/s/articleView?id=data.c360_a_mce_migration_configure.htm&language=en_US&type=5 |
 | Understanding the Ad Activation Report | data.c360_a_mce_ad_activation_report.htm | 4 | 3454 | https://help.salesforce.com/s/articleView?id=data.c360_a_mce_ad_activation_report.htm&language=en_US&type=5 |
 | Enrichment Considerations | data.c360_a_enrichment_considerations.htm | 4 | 17771 | https://help.salesforce.com/s/articleView?id=data.c360_a_enrichment_considerations.htm&language=en_US&type=5 |
-| Billing Considerations for Data 360 Enrichments | data.c360_a_enrichment_considerations_cost.htm | 4 | 8208 | https://help.salesforce.com/s/articleView?id=data.c360_a_enrichment_considerations_cost.htm&language=en_US&type=5 |
+| Billing Considerations for Data 360 Enrichments | data.c360_a_enrichment_considerations_cost.htm | 4 | 8650 | https://help.salesforce.com/s/articleView?id=data.c360_a_enrichment_considerations_cost.htm&language=en_US&type=5 |
 | Create a Related List Enrichment | data.c360_a_create_a_related_list_enrichment.htm | 4 | 5766 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_a_related_list_enrichment.htm&language=en_US&type=5 |
 | Create a Permission Set for a Related List Enrichment | data.c360_a_create_a_related_list_permset.htm | 4 | 3224 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_a_related_list_permset.htm&language=en_US&type=5 |
 | Delete a Related List Enrichment | data.c360_a_delete_a_related_list_enrichment.htm | 4 | 2045 | https://help.salesforce.com/s/articleView?id=data.c360_a_delete_a_related_list_enrichment.htm&language=en_US&type=5 |
@@ -377,6 +387,7 @@ Discovery depth: 4
 | Build and Deploy Copy Field Enrichments from a Data 360 Sandbox | data.c360_a_copy_field_enrichment_deploy_sandbox.htm | 4 | 3936 | https://help.salesforce.com/s/articleView?id=data.c360_a_copy_field_enrichment_deploy_sandbox.htm&language=en_US&type=5 |
 | Enrichment Troubleshooting | data.c360_a_enrichment_troubleshooting.htm | 4 | 3948 | https://help.salesforce.com/s/articleView?id=data.c360_a_enrichment_troubleshooting.htm&language=en_US&type=5 |
 | Configure the Data 360 Engagement Timeline Widget | data.c360_a_configure_engagement_timeline_widget.htm | 4 | 3233 | https://help.salesforce.com/s/articleView?id=data.c360_a_configure_engagement_timeline_widget.htm&language=en_US&type=5 |
+| Configure the Data 360 Unified Profile Widget | data.c360_a_configure_unified_profile_widget.htm | 4 | 4572 | https://help.salesforce.com/s/articleView?id=data.c360_a_configure_unified_profile_widget.htm&language=en_US&type=5 |
 | Create a Data Space | data.c360_a_data_spaces_create.htm | 4 | 2568 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_spaces_create.htm&language=en_US&type=5 |
 | Follow Steps to Ingest Google Analytics into Data 360 | data.c360_a_ga_task_steps.htm | 4 | 5205 | https://help.salesforce.com/s/articleView?id=data.c360_a_ga_task_steps.htm&language=en_US&type=5 |
 | Create a Custom Data Model Object from an Existing Data Model Object | data.c360_a_create_custom_dmo_from_existing.htm | 4 | 1032 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_custom_dmo_from_existing.htm&language=en_US&type=5 |
@@ -420,7 +431,7 @@ Discovery depth: 4
 | Cumulus Uses Data 360 Data Throughout Marketing Cloud Engagement to Create Event-Triggered Journeys | data.c360_a_mcdf_cumulus_uses.htm | 4 | 1922 | https://help.salesforce.com/s/articleView?id=data.c360_a_mcdf_cumulus_uses.htm&language=en_US&type=5 |
 | Data Foundation Considerations and Best Practices | data.c360_a_mcdf_best_practices.htm | 4 | 10645 | https://help.salesforce.com/s/articleView?id=data.c360_a_mcdf_best_practices.htm&language=en_US&type=5 |
 | Add Related Attributes to an Activation | data.c360_a_activate_data_related_attributes.htm | 4 | 4873 | https://help.salesforce.com/s/articleView?id=data.c360_a_activate_data_related_attributes.htm&language=en_US&type=5 |
-| Create a Marketing Cloud Engagement Activation Target | data.c360_a_create_marketing_cloud_activation_target.htm | 4 | 3245 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_marketing_cloud_activation_target.htm&language=en_US&type=5 |
+| Create a Marketing Cloud Engagement Activation Target | data.c360_a_create_marketing_cloud_activation_target.htm | 4 | 4711 | https://help.salesforce.com/s/articleView?id=data.c360_a_create_marketing_cloud_activation_target.htm&language=en_US&type=5 |
 | Associated Terms for Related Attributes | data.c360_a_ra_associated_terms.htm | 4 | 2475 | https://help.salesforce.com/s/articleView?id=data.c360_a_ra_associated_terms.htm&language=en_US&type=5 |
 | Solution Workflow for Related Attributes | data.c360_a_ra_solution_workflow.htm | 4 | 894 | https://help.salesforce.com/s/articleView?id=data.c360_a_ra_solution_workflow.htm&language=en_US&type=5 |
 | Use Case 1: Loyalty Status SMS Notification | data.c360_a_relatt_use_case_1.htm | 4 | 1122 | https://help.salesforce.com/s/articleView?id=data.c360_a_relatt_use_case_1.htm&language=en_US&type=5 |
@@ -439,9 +450,9 @@ Discovery depth: 4
 | Locate the Data Extension in Marketing Cloud Engagement | data.c360_a_ra_locate_data_extension.htm | 4 | 2378 | https://help.salesforce.com/s/articleView?id=data.c360_a_ra_locate_data_extension.htm&language=en_US&type=5 |
 | Compose the Email in Content Builder | data.c360_a_ra_compose_email.htm | 4 | 7512 | https://help.salesforce.com/s/articleView?id=data.c360_a_ra_compose_email.htm&language=en_US&type=5 |
 | Create a Welcome Series in Journey Builder | data.c360_a_ra_welcome_series.htm | 4 | 2781 | https://help.salesforce.com/s/articleView?id=data.c360_a_ra_welcome_series.htm&language=en_US&type=5 |
-| Activation Targets in Data 360 | data.c360_a_activation_targets.htm | 4 | 3613 | https://help.salesforce.com/s/articleView?id=data.c360_a_activation_targets.htm&language=en_US&type=5 |
+| Activation Targets in Data 360 | data.c360_a_activation_targets.htm | 4 | 4019 | https://help.salesforce.com/s/articleView?id=data.c360_a_activation_targets.htm&language=en_US&type=5 |
 | Activation for Data 360 Segments | data.c360_a_activation_for_a_segment.htm | 4 | 11456 | https://help.salesforce.com/s/articleView?id=data.c360_a_activation_for_a_segment.htm&language=en_US&type=5 |
-| Contact Points and Source Priority Order | data.c360_a_contact_points.htm | 4 | 8889 | https://help.salesforce.com/s/articleView?id=data.c360_a_contact_points.htm&language=en_US&type=5 |
+| Contact Points and Source Priority Order | data.c360_a_contact_points.htm | 4 | 11487 | https://help.salesforce.com/s/articleView?id=data.c360_a_contact_points.htm&language=en_US&type=5 |
 | Email a Contract Renewal Notification (B2B) Use Case | data.c360_a_activation_filtering_uc1_contract_main.htm | 4 | 1802 | https://help.salesforce.com/s/articleView?id=data.c360_a_activation_filtering_uc1_contract_main.htm&language=en_US&type=5 |
 | Email a New Service Promo Notification (B2C) Use Case | data.c360_a_activation_filtering_uc2_service_main.htm | 4 | 1893 | https://help.salesforce.com/s/articleView?id=data.c360_a_activation_filtering_uc2_service_main.htm&language=en_US&type=5 |
 | Text a Policy Change SMS Notification (B2C) Use Case | data.c360_a_activation_filtering_uc3_policy_main.htm | 4 | 1773 | https://help.salesforce.com/s/articleView?id=data.c360_a_activation_filtering_uc3_policy_main.htm&language=en_US&type=5 |
@@ -454,27 +465,31 @@ Discovery depth: 4
 | Objects Shared with Companion Orgs | data.c360_a_companion_connection_shared_objects.htm | 4 | 707 | https://help.salesforce.com/s/articleView?id=data.c360_a_companion_connection_shared_objects.htm&language=en_US&type=5 |
 | Metadata Ownership in Connected Orgs | data.c360_a_data_cloud_one_metadata_ownership.htm | 4 | 900 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_one_metadata_ownership.htm&language=en_US&type=5 |
 | Understand Data Spaces in Companion Orgs | data.c360_a_data_spaces_in_companion_orgs.htm | 4 | 1751 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_spaces_in_companion_orgs.htm&language=en_US&type=5 |
-| Data Cloud One Companion Connection Statuses | data.c360_a_companion_connection_statuses.htm | 4 | 3027 | https://help.salesforce.com/s/articleView?id=data.c360_a_companion_connection_statuses.htm&language=en_US&type=5 |
+| Data Cloud One Companion Connection Statuses | data.c360_a_companion_connection_statuses.htm | 4 | 5690 | https://help.salesforce.com/s/articleView?id=data.c360_a_companion_connection_statuses.htm&language=en_US&type=5 |
 | Version Mismatch Errors in Data Cloud One Orgs | data.c360_a_data_cloud_one_version_mismatch.htm | 4 | 3663 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_one_version_mismatch.htm&language=en_US&type=5 |
-| Data 360 Features on Companion Orgs | data.c360_a_companion_org_data_cloud_features.htm | 4 | 4492 | https://help.salesforce.com/s/articleView?id=data.c360_a_companion_org_data_cloud_features.htm&language=en_US&type=5 |
+| Data 360 Features on Companion Orgs | data.c360_a_companion_org_data_cloud_features.htm | 4 | 4538 | https://help.salesforce.com/s/articleView?id=data.c360_a_companion_org_data_cloud_features.htm&language=en_US&type=5 |
 | Data 360 Connection Details on Companion Orgs | data.c360_a_companion_org_connection_details.htm | 4 | 1748 | https://help.salesforce.com/s/articleView?id=data.c360_a_companion_org_connection_details.htm&language=en_US&type=5 |
 | Grant Data Cloud One Access to Users | data.c360_a_userpermissions_data_cloud_one.htm | 4 | 1302 | https://help.salesforce.com/s/articleView?id=data.c360_a_userpermissions_data_cloud_one.htm&language=en_US&type=5 |
+| Data Cloud One Companion Connections and Sandbox Refreshes | data.c360_a_data_cloud_one_sandbox_refreshes.htm | 4 | 2669 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_one_sandbox_refreshes.htm&language=en_US&type=5 |
+| Hydrate a Data Cloud One Companion Sandbox | data.c360_a_data_cloud_one_hydratable_sandbox.htm | 4 | 5015 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_one_hydratable_sandbox.htm&language=en_US&type=5 |
 | External Activation Platforms | data.c360_a_build_external_activation_platforms.htm | 4 | 2995 | https://help.salesforce.com/s/articleView?id=data.c360_a_build_external_activation_platforms.htm&language=en_US&type=5 |
 | Requirements for External Activation Targets | data.c360_a_requirements_for_external_activation_targets.htm | 4 | 2893 | https://help.salesforce.com/s/articleView?id=data.c360_a_requirements_for_external_activation_targets.htm&language=en_US&type=5 |
-| Identity Boost | data.c360_a_crc_identity_boost.htm | 4 | 6849 | https://help.salesforce.com/s/articleView?id=data.c360_a_crc_identity_boost.htm&language=en_US&type=5 |
+| Identity Boost | data.c360_a_crc_identity_boost.htm | 4 | 7331 | https://help.salesforce.com/s/articleView?id=data.c360_a_crc_identity_boost.htm&language=en_US&type=5 |
 | Add Filters to the Activation Membership | data.c360_a_activation_membership_filtering.htm | 4 | 3628 | https://help.salesforce.com/s/articleView?id=data.c360_a_activation_membership_filtering.htm&language=en_US&type=5 |
-| Add Filters to Contact Points in Activation | data.c360_a_contact_point_filtering.htm | 4 | 3253 | https://help.salesforce.com/s/articleView?id=data.c360_a_contact_point_filtering.htm&language=en_US&type=5 |
+| Add Filters to Contact Points in Activation | data.c360_a_contact_point_filtering.htm | 4 | 3580 | https://help.salesforce.com/s/articleView?id=data.c360_a_contact_point_filtering.htm&language=en_US&type=5 |
 | Audience Data Model Object | data.c360_a_audience_data_model_object.htm | 4 | 2966 | https://help.salesforce.com/s/articleView?id=data.c360_a_audience_data_model_object.htm&language=en_US&type=5 |
-| Activation Type and Target Compatibility | data.c360_a_publish_schedule_activation_target_compatibility.htm | 4 | 2272 | https://help.salesforce.com/s/articleView?id=data.c360_a_publish_schedule_activation_target_compatibility.htm&language=en_US&type=5 |
+| Activation Type and Target Compatibility | data.c360_a_publish_schedule_activation_target_compatibility.htm | 4 | 2326 | https://help.salesforce.com/s/articleView?id=data.c360_a_publish_schedule_activation_target_compatibility.htm&language=en_US&type=5 |
 | Identity Boost for Ad Audiences Partners | data.c360_a_ad_audiences_identity_boost.htm | 4 | 4305 | https://help.salesforce.com/s/articleView?id=data.c360_a_ad_audiences_identity_boost.htm&language=en_US&type=5 |
 | File Name Examples for File Storage Activation | data.c360_a_file_name_examples.htm | 4 | 2858 | https://help.salesforce.com/s/articleView?id=data.c360_a_file_name_examples.htm&language=en_US&type=5 |
 | Create an Activation for File Storage Target | data.c360_a_add_activation_target.htm | 4 | 11610 | https://help.salesforce.com/s/articleView?id=data.c360_a_add_activation_target.htm&language=en_US&type=5 |
+| Set Up SmartFill for an Object | data.c360_a_document_ai_smartfill_setup.htm | 4 | 4154 | https://help.salesforce.com/s/articleView?id=data.c360_a_document_ai_smartfill_setup.htm&language=en_US&type=5 |
+| Update a Record with SmartFill | data.c360_a_document_ai_smartfill_update_record.htm | 4 | 2229 | https://help.salesforce.com/s/articleView?id=data.c360_a_document_ai_smartfill_update_record.htm&language=en_US&type=5 |
 | Add a Data Kit to a Package | data.c360_a_publish_package_kit.htm | 4 | 1920 | https://help.salesforce.com/s/articleView?id=data.c360_a_publish_package_kit.htm&language=en_US&type=5 |
 | Disconnect a Salesforce CRM Connection | data.c360_a_disconnect_a_salesforce_crm_connection.htm | 4 | 2893 | https://help.salesforce.com/s/articleView?id=data.c360_a_disconnect_a_salesforce_crm_connection.htm&language=en_US&type=5 |
 | Delete a Data Stream | data.c360_a_delete_a_data_stream.htm | 4 | 1858 | https://help.salesforce.com/s/articleView?id=data.c360_a_delete_a_data_stream.htm&language=en_US&type=5 |
 | Activate or Deactivate a Retriever Version | data.c360_a_ai_retriever_version_activate.htm | 4 | 1464 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever_version_activate.htm&language=en_US&type=5 |
 | Test an Individual Retriever | data.c360_a_ai_retriever_test_create.htm | 4 | 7711 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever_test_create.htm&language=en_US&type=5 |
-| Considerations for Data Kits in Data 360 | data.c360_a_data_cloud_datakit_consideration.htm | 4 | 3165 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_datakit_consideration.htm&language=en_US&type=5 |
+| Considerations for Data Kits in Data 360 | data.c360_a_data_cloud_datakit_consideration.htm | 4 | 3574 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_datakit_consideration.htm&language=en_US&type=5 |
 | Create and Publish a Standard Data Kit | data.c360_a_data_stream_bundle_package_kits.htm | 4 | 3644 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_stream_bundle_package_kits.htm&language=en_US&type=5 |
 | Deploy Data Kit Components in Data 360 | data.c360_deploy_data_kit_components.htm | 4 | 3339 | https://help.salesforce.com/s/articleView?id=data.c360_deploy_data_kit_components.htm&language=en_US&type=5 |
 | Update a Data Kit in Data 360 | data.c360_a_update_a_data_kit_in_customer_data_platform.htm | 4 | 1990 | https://help.salesforce.com/s/articleView?id=data.c360_a_update_a_data_kit_in_customer_data_platform.htm&language=en_US&type=5 |
@@ -492,4 +507,4 @@ Discovery depth: 4
 | Edit or Delete a Retriever Version | data.c360_a_ai_retriever_version_edit.htm | 4 | 2033 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever_version_edit.htm&language=en_US&type=5 |
 | Test an Ensemble Retriever | data.c360_a_ai_retriever_test_ensemble.htm | 4 | 5979 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever_test_ensemble.htm&language=en_US&type=5 |
 | Retriever Metrics and Results | data.c360_a_ai_retriever_test_metrics.htm | 4 | 4368 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever_test_metrics.htm&language=en_US&type=5 |
-| Billing Considerations for Testing Retrievers | data.c360_a_ai_retriever_test_billing.htm | 4 | 5986 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever_test_billing.htm&language=en_US&type=5 |
+| Billing Considerations for Testing Retrievers | data.c360_a_ai_retriever_test_billing.htm | 4 | 6255 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever_test_billing.htm&language=en_US&type=5 |

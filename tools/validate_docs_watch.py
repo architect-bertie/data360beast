@@ -152,8 +152,8 @@ def validate_structure(issues: list[str]) -> None:
 
     contract = json.loads((ROOT / "docs/data360/sf-skills-data360-companion.json").read_text(encoding="utf-8"))
     names = [item.get("upstreamName") for item in contract.get("companionSkills", [])]
-    if len(names) != 2 or set(names) != {"data360-schema-get", "data360-code-extension-generate"}:
-        fail(issues, "companion contract must contain the two supported upstream skills")
+    if set(names) != {"data360-code-extension-generate"} or len(names) != 1:
+        fail(issues, "companion contract must contain the supported upstream skill")
     for relative in ("manifest.json", "docs/agent-manifest.json"):
         metadata = json.loads((ROOT / relative).read_text(encoding="utf-8"))
         packs = [pack for pack in metadata.get("companionSkillPacks", [])

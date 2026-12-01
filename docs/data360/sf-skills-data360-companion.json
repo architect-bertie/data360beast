@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0",
   "name": "Salesforce sf-skills Data 360 Companion Contract",
-  "updated": "2026-10-29",
+  "updated": "2026-12-01",
   "purpose": "Machine-readable contract for using the Salesforce sf-skills repository as a Data 360 execution and debugging companion to Data360 Beast without vendoring upstream skill content.",
   "upstream": {
     "repository": "https://github.com/forcedotcom/sf-skills",
     "packageName": "@salesforce/afv-skills",
-    "observedPackageVersion": "1.67.0",
-    "observedRef": "985407c7f7896030759d3310fe47d652265916b3",
-    "observedRefDate": "2026-10-29",
+    "observedPackageVersion": "1.72.0",
+    "observedRef": "b757b21a206bd963b747f9088e147f2fb777986a",
+    "observedRefDate": "2026-12-01",
     "license": "CC-BY-NC-4.0",
     "installRoot": "skills/"
   },
@@ -41,14 +41,6 @@
   ],
   "companionSkills": [
     {
-      "upstreamName": "data360-schema-get",
-      "beastPhase": "retrieve",
-      "beastSpecialistSkill": "sf-datacloud-retrieve",
-      "purpose": "DLO and DMO schema inspection helpers for target-org metadata discovery.",
-      "upstreamPath": "skills/data360-schema-get",
-      "upstreamUrl": "https://github.com/forcedotcom/sf-skills/tree/main/skills/data360-schema-get"
-    },
-    {
       "upstreamName": "data360-code-extension-generate",
       "beastPhase": "develop-package",
       "beastSpecialistSkill": "sf-datacloud",
@@ -71,32 +63,44 @@
   ],
   "observedFiles": {
     "skills/data360-code-extension-generate/SKILL.md": {
-      "bytes": 10963,
-      "sha256": "d7a3d2c062e3a2a7efe0458efd8ed2e7e9f938e7aacd47c7a0c6434be0c2410a"
+      "bytes": 17360,
+      "sha256": "60ea6e54c3a3ae0b3c2d4ee38f6c3b69f80535896ac274aab5ae91b4480dca85"
     },
     "skills/data360-code-extension-generate/references/README.md": {
-      "bytes": 5091,
-      "sha256": "b271472515c5f8e354dd79e9e5f75b9b7ac5803f099355d727f698e23c866f39"
+      "bytes": 3298,
+      "sha256": "b34fadd53fa6a76d2ad5938047113285625a4bcd9e4cddc8335255485f496638"
+    },
+    "skills/data360-code-extension-generate/references/environment-setup.md": {
+      "bytes": 10708,
+      "sha256": "27dcafce7b5ead19aadc102e6425bad800cfe4cdb78a1925162393edbc0186c4"
+    },
+    "skills/data360-code-extension-generate/references/mcp-integration.md": {
+      "bytes": 3732,
+      "sha256": "fa001b72ed13d0bb5a10d24d4e7078ecf45df8b65f50ca03bdb7cfdac3fa6e25"
     },
     "skills/data360-code-extension-generate/references/quick-reference.md": {
-      "bytes": 6628,
-      "sha256": "cf3949da535e692c3bb21b66a13edc6b87d1ebbe45dff295797cae84fbdc24c5"
+      "bytes": 7234,
+      "sha256": "55970d705ba50d6319345bb6ce78a21db3c84c1ee5e09e34d746abf707d600e4"
     },
-    "skills/data360-schema-get/SKILL.md": {
-      "bytes": 9849,
-      "sha256": "f5733654d5096db59c2d77d784e6377065deaa4293d801334cd500b01fde5a5c"
+    "skills/data360-code-extension-generate/references/run-logs.md": {
+      "bytes": 2378,
+      "sha256": "2cb1189908c8f85939e4fabee1f6074413b89a36196de19bf0623d932ef5b101"
     },
-    "skills/data360-schema-get/references/README.md": {
-      "bytes": 4425,
-      "sha256": "02cfddcc57bbac78a6e7c925f4751a686dd06bf050bddfe2e37dad9bc5b13c71"
+    "skills/data360-code-extension-generate/references/schema-discovery.md": {
+      "bytes": 2766,
+      "sha256": "f2599ec589c64ececb830e26cdb73362b3824a070810142c81c579b249b7aa8d"
     },
-    "skills/data360-schema-get/scripts/get_dlo_schema.py": {
-      "bytes": 7880,
-      "sha256": "31fd8c6398bb204e795925cf78314a4fe6325646a47b2220c0a0ff54387522d9"
+    "skills/data360-code-extension-generate/references/troubleshooting.md": {
+      "bytes": 9168,
+      "sha256": "152111e83217e54c9a7ed08600bc0890038f7c4518227388299b759763b9edb6"
     },
-    "skills/data360-schema-get/scripts/get_dmo_schema.py": {
-      "bytes": 7523,
-      "sha256": "a9d580bed1ba40a0e6ee577386bc9871f0f2ce2ed9ad77d85e1c8208b84e07d9"
+    "skills/data360-code-extension-generate/scripts/check_env.sh": {
+      "bytes": 10429,
+      "sha256": "24dfa7bbfaee87b2d3e1b8fe6a0dfbdaffe7a395eb434951f85eff9cf809a22a"
+    },
+    "skills/data360-code-extension-generate/scripts/venv_hook.sh": {
+      "bytes": 888,
+      "sha256": "7ca8726c9d2e0260f1a75f611313dd9b41c63581098b8f238d0077e4ce92523b"
     }
   },
   "retiredCompanionSkills": [
@@ -169,6 +173,16 @@
       "upstreamUrl": "https://github.com/forcedotcom/sf-skills/tree/main/skills/data360-query",
       "reason": "Removed upstream",
       "removalCommit": "0851d45f78fdfa511bda12446c8cbe7c83c0d352"
+    },
+    {
+      "upstreamName": "data360-schema-get",
+      "beastPhase": "retrieve",
+      "beastSpecialistSkill": "sf-datacloud-retrieve",
+      "purpose": "DLO and DMO schema inspection helpers for target-org metadata discovery.",
+      "upstreamPath": "skills/data360-schema-get",
+      "upstreamUrl": "https://github.com/forcedotcom/sf-skills/tree/main/skills/data360-schema-get",
+      "reason": "Removed upstream",
+      "removalCommit": "23d70a44e358330a5f0d47849556024b6fae2ab6"
     }
   ]
 }
