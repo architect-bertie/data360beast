@@ -239,7 +239,7 @@ _Auto-synced from sf-docs captures of official Salesforce Developer documentatio
 - https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/query-logs-api.html - Query Code Extension Logs by Using the Query API | Code Extension in Data 360 | Data 360 Code Extension Guide | Salesforce Developers
 - https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/migrate-code-to-prod.html - Migrate Custom Script to Production | Code Extension in Data 360 | Data 360 Code Extension Guide | Salesforce Developers
 
-**Source fingerprint:** `9036b5bba36903a6a01af098`
+**Source fingerprint:** `58788b511cff7b8760d8a675`
 
 **Implementation notes:**
 - Separate scripts, which run as batch data transforms, from functions, which run in the search-index chunking pipeline.

@@ -101,6 +101,6 @@ Current observed upstream:
 
 - Repository: <https://github.com/forcedotcom/sf-skills>
 - Package: `@salesforce/afv-skills`
-- Version: `1.67.0`
-- Commit: `985407c7f7896030759d3310fe47d652265916b3`
-- Observed: 2026-10-29
+- Version: `1.72.0`
+- Commit: `b757b21a206bd963b747f9088e147f2fb777986a`
+- Observed: 2026-12-01

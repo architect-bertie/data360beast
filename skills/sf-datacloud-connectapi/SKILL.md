@@ -209,10 +209,10 @@ _Auto-synced from sf-docs captures of official Salesforce Developer documentatio
 **Sources:**
 - https://developer.salesforce.com/docs/data/connectapi/overview - Data 360 Connect REST API
 - https://developer.salesforce.com/docs/data/connectapi/guide/features_cdp_dbt_validations.html - Supported Validations for DBT Segments | Data 360 Connect REST API | Salesforce Developers
-- https://developer.salesforce.com/docs/data/connectapi/guide/query-use-case.html - Query | Use Case Examples | Data 360 Connect REST API | Salesforce Developers
+- https://developer.salesforce.com/docs/data/connectapi/guide/query-use-case.html - Query: Retrieve Campaign Engagement Records | Use Case Examples | Data 360 Connect REST API | Salesforce Developers
 - https://developer.salesforce.com/docs/data/connectapi/guide/deploy-data-kit-payloads.html - Supported Component Types for Data Kit Deployment | Data 360 Connect REST API | Salesforce Developers
 
-**Source fingerprint:** `50ecafec88d1a09512cebe19`
+**Source fingerprint:** `c48c20a0156e7a0a7da82eb8`
 
 **Implementation notes:**
 - Use the current Connect REST OpenAPI reference before writing paths or request bodies; guide examples explain workflows but do not replace schema validation.
