@@ -60,10 +60,9 @@ python3 skills/data360beast/scripts/install_sf_skills_data360_companion.py
 
 | Beast phase | Beast specialist | Salesforce `sf-skills` companion |
 | --- | --- | --- |
-| Retrieve schema | `sf-datacloud-retrieve` | `data360-schema-get` |
 | Develop/package | `sf-datacloud` | `data360-code-extension-generate` |
 
-The seven former phase companions were removed upstream in commit
+The schema companion was removed upstream in commit `23d70a44e358330a5f0d47849556024b6fae2ab6`. The seven former phase companions were removed upstream in commit
 `0851d45f78fdfa511bda12446c8cbe7c83c0d352` and are retired. For those workflows,
 use the matching Beast specialist listed above, or `sf-datacloud` for
 cross-phase work, with Beast preflight and operation-specific proof. Existing

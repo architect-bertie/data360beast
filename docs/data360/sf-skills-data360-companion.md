@@ -58,10 +58,11 @@ Agentforce Vibes extension package or local `node_modules` package folders.
 
 | Beast phase | Beast specialist | Upstream companion skill |
 | --- | --- | --- |
-| Retrieve schema | `sf-datacloud-retrieve` | `data360-schema-get` |
 | Develop/package | `sf-datacloud` | `data360-code-extension-generate` |
 
 ## Operating Loop
+
+Upstream also removed `data360-schema-get` in commit `23d70a44e358330a5f0d47849556024b6fae2ab6`. Use Beast's retrieve specialist for schema discovery; existing local copies may be stale.
 
 Upstream removed `data360-orchestrate`, `data360-connect`, `data360-prepare`,
 `data360-harmonize`, `data360-segment`, `data360-activate`, and `data360-query`

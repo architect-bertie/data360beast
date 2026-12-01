@@ -117,8 +117,7 @@ python3 skills/data360beast/scripts/install_sf_skills_data360_companion.py --dry
 python3 skills/data360beast/scripts/install_sf_skills_data360_companion.py
 ```
 
-The installer fetches only `data360-schema-get` and
-`data360-code-extension-generate` from
+The installer fetches only `data360-code-extension-generate` from
 [`forcedotcom/sf-skills`](https://github.com/forcedotcom/sf-skills). It does
 not vendor upstream skill bodies into this repo and refuses to write into VS
 Code Agentforce Vibes `globalStorage` or local `node_modules` package folders.

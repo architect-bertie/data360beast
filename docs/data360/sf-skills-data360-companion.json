@@ -41,14 +41,6 @@
   ],
   "companionSkills": [
     {
-      "upstreamName": "data360-schema-get",
-      "beastPhase": "retrieve",
-      "beastSpecialistSkill": "sf-datacloud-retrieve",
-      "purpose": "DLO and DMO schema inspection helpers for target-org metadata discovery.",
-      "upstreamPath": "skills/data360-schema-get",
-      "upstreamUrl": "https://github.com/forcedotcom/sf-skills/tree/main/skills/data360-schema-get"
-    },
-    {
       "upstreamName": "data360-code-extension-generate",
       "beastPhase": "develop-package",
       "beastSpecialistSkill": "sf-datacloud",
@@ -81,22 +73,6 @@
     "skills/data360-code-extension-generate/references/quick-reference.md": {
       "bytes": 6628,
       "sha256": "cf3949da535e692c3bb21b66a13edc6b87d1ebbe45dff295797cae84fbdc24c5"
-    },
-    "skills/data360-schema-get/SKILL.md": {
-      "bytes": 9849,
-      "sha256": "f5733654d5096db59c2d77d784e6377065deaa4293d801334cd500b01fde5a5c"
-    },
-    "skills/data360-schema-get/references/README.md": {
-      "bytes": 4425,
-      "sha256": "02cfddcc57bbac78a6e7c925f4751a686dd06bf050bddfe2e37dad9bc5b13c71"
-    },
-    "skills/data360-schema-get/scripts/get_dlo_schema.py": {
-      "bytes": 7880,
-      "sha256": "31fd8c6398bb204e795925cf78314a4fe6325646a47b2220c0a0ff54387522d9"
-    },
-    "skills/data360-schema-get/scripts/get_dmo_schema.py": {
-      "bytes": 7523,
-      "sha256": "a9d580bed1ba40a0e6ee577386bc9871f0f2ce2ed9ad77d85e1c8208b84e07d9"
     }
   },
   "retiredCompanionSkills": [
@@ -169,6 +145,16 @@
       "upstreamUrl": "https://github.com/forcedotcom/sf-skills/tree/main/skills/data360-query",
       "reason": "Removed upstream",
       "removalCommit": "0851d45f78fdfa511bda12446c8cbe7c83c0d352"
+    },
+    {
+      "upstreamName": "data360-schema-get",
+      "beastPhase": "retrieve",
+      "beastSpecialistSkill": "sf-datacloud-retrieve",
+      "purpose": "DLO and DMO schema inspection helpers for target-org metadata discovery.",
+      "upstreamPath": "skills/data360-schema-get",
+      "upstreamUrl": "https://github.com/forcedotcom/sf-skills/tree/main/skills/data360-schema-get",
+      "reason": "Removed upstream",
+      "removalCommit": "23d70a44e358330a5f0d47849556024b6fae2ab6"
     }
   ]
 }
