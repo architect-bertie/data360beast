@@ -93,7 +93,7 @@ _Auto-synced from the local sf-docs cached Salesforce Help export (official docs
 - data.c360_a_data_cloud_one_sandboxes.htm — Considerations for Data Cloud One in a Sandbox Org
 - data.c360_a_companion_connections.htm — Data Cloud One Companion Connections
 
-**Source fingerprint:** `dad870a3e72d9f7ef25f28e2`
+**Source fingerprint:** `8034b05438e96d7e70dd1116`
 
 **Notes:**
 - Choose business outcomes, source/data strategy, users, permissions, limits, and topology before asset creation.
