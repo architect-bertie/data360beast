@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "generatedAt": "2026-12-01T14:19:39.907845+00:00",
+  "generatedAt": "2026-12-07T14:05:01.509637+00:00",
   "scope": {
     "helpSeed": "https://help.salesforce.com/s/articleView?id=data.c360_a_product_considerations.htm&language=en_US&type=5",
     "developerCenter": "https://developer.salesforce.com/developer-centers/data-cloud",
@@ -1371,33 +1371,6 @@
       "label": "query-federation"
     },
     {
-      "id": "page:21a81158ddad2a7c355e",
-      "sourceType": "help",
-      "source": "https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_graphs.htm&language=en_US&type=5",
-      "title": "Billing Considerations for Data Graphs",
-      "identifier": "data.c360_a_billing_considerations_for_data_graphs.htm",
-      "depth": 3,
-      "parent": "data.c360_a_streaming_dg.htm",
-      "contentHash": "f01c2a875bc9a922d6c2d30ead250e30410b64a77896f9070303a011e88b98d6",
-      "status": "captured",
-      "type": "official-page",
-      "topics": [
-        "acceleration-and-refresh",
-        "data-streams-and-ingestion",
-        "dmo-modeling-and-mapping",
-        "limits-and-considerations",
-        "query-and-sql"
-      ],
-      "phases": [
-        "connect",
-        "prepare",
-        "harmonize",
-        "retrieve",
-        "ai-search",
-        "automation"
-      ]
-    },
-    {
       "id": "page:6ff08b5482ee1669978f",
       "sourceType": "help",
       "source": "https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_ingestion.htm&language=en_US&type=5",
@@ -1578,18 +1551,16 @@
       "identifier": "data.c360_a_build_and_manage_data_graphs.htm",
       "depth": 1,
       "parent": "mktg.persnl_agentforce_configure_get_context_action.htm",
-      "contentHash": "bcc83b0627b346c92065384d31276d8b564c28acc63776c8ea4a23680458df73",
+      "contentHash": "44f11b46449b200024dda508fcf60d2da728f5bbad1a9ed1651d6cc5c8941c91",
       "status": "captured",
       "type": "official-page",
       "topics": [
-        "acceleration-and-refresh",
+        "limits-and-considerations",
         "packaging-and-deployment"
       ],
       "phases": [
-        "prepare",
         "retrieve",
         "insight",
-        "automation",
         "develop-package"
       ]
     },
@@ -1877,20 +1848,20 @@
       "id": "page:7f1df479a2f3c55e0378",
       "sourceType": "help",
       "source": "https://help.salesforce.com/s/articleView?id=data.c360_a_companion_connection_delete.htm&language=en_US&type=5",
-      "title": "Delete a Companion Connection",
+      "title": "Disconnect a Companion Connection",
       "identifier": "data.c360_a_companion_connection_delete.htm",
       "depth": 3,
       "parent": "data.c360_a_companion_connections.htm",
-      "contentHash": "04031b48aac043795d0217bb2ec4cf4ad48dd6dd4344d2334eed481e1840a4c6",
+      "contentHash": "e824dcd100d6d7c2d3dcaf50d06b68b5d6dc818ed715d4d4fe4e4732e57c13c6",
       "status": "captured",
       "type": "official-page",
       "topics": [
-        "connections-and-connectors",
-        "troubleshooting-and-readiness"
+        "connections-and-connectors"
       ],
       "phases": [
         "connect",
-        "automation"
+        "govern",
+        "retrieve"
       ]
     },
     {
@@ -1966,7 +1937,7 @@
       "identifier": "data.c360_a_companion_connections.htm",
       "depth": 2,
       "parent": "data.c360_a_lifecycle_management_cleanup.htm",
-      "contentHash": "f3fc99fea96a970f6f559e7d9aa436fec588ef030534888c6991476461e35804",
+      "contentHash": "f306dfd9668c7ed2596ef47b243ca9eb643e9cac998676140eda578004f9737f",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -2130,7 +2101,7 @@
       "identifier": "data.c360_a_connect_external_activation_platform.htm",
       "depth": 2,
       "parent": "data.c360_a_data_target_configuration_in_data_cloud.htm",
-      "contentHash": "beedc711e8989767664b497db7d65642e8807252171e9ac85e4380a9397b49ac",
+      "contentHash": "7c7504a7708a8faaeaa56cbf630cf3c2aec3081a48d1836c4f063a6fd5ae1c9e",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -2199,7 +2170,7 @@
       "identifier": "data.c360_a_connectors.htm",
       "depth": 4,
       "parent": "data.c360_a_data_ingestion.htm",
-      "contentHash": "eaab78e668dc061cfb7ee83328d9d6ba7e696653dce45802dd7a13392fc02486",
+      "contentHash": "cc9e6a0f627a639e4ba2abf1e3909b9c7b2ec49f082deae9281565c7634fd3b5",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -3696,24 +3667,6 @@
       ]
     },
     {
-      "id": "page:cc64b8dc7222059c6eac",
-      "sourceType": "help",
-      "source": "https://help.salesforce.com/s/articleView?id=data.c360_a_data_graph_refresh_history.htm&language=en_US&type=5",
-      "title": "Data Graph Refresh History",
-      "identifier": "data.c360_a_data_graph_refresh_history.htm",
-      "depth": 2,
-      "parent": "data.c360_a_build_and_manage_data_graphs.htm",
-      "contentHash": "0bb9af995e596fe16b9fee36240f99bac3851729b3bd89aa735039d4d693ed28",
-      "status": "captured",
-      "type": "official-page",
-      "topics": [
-        "acceleration-and-refresh"
-      ],
-      "phases": [
-        "automation"
-      ]
-    },
-    {
       "id": "page:8ef86135abeda93586db",
       "sourceType": "help",
       "source": "https://help.salesforce.com/s/articleView?id=data.c360_a_data_ingestion.htm&language=en_US&type=5",
@@ -4401,7 +4354,7 @@
       "identifier": "data.c360_a_dc_resources.htm",
       "depth": 2,
       "parent": "data.c360_a_data_cloud.htm",
-      "contentHash": "a81966796797b6cee8a27a96f68faadbe92a4472f2975857bbddb935df92b233",
+      "contentHash": "1f58e519e93b0335b823b9443f46ed2ce8da3417240e96313c9a179d69dd1cc6",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -4549,73 +4502,6 @@
       ],
       "phases": [
         "retrieve"
-      ]
-    },
-    {
-      "id": "page:86c1e62e74036f2c8ada",
-      "sourceType": "help",
-      "source": "https://help.salesforce.com/s/articleView?id=data.c360_a_dg_data_drift.htm&language=en_US&type=5",
-      "title": "Data Drift in High-Frequency Data Graph Refreshes",
-      "identifier": "data.c360_a_dg_data_drift.htm",
-      "depth": 3,
-      "parent": "data.c360_a_data_graph_refresh_history.htm",
-      "contentHash": "25f22a454113f4b3ac8cb233dd5339264c647fff5b256fee42f74e4818dbf557",
-      "status": "captured",
-      "type": "official-page",
-      "topics": [
-        "acceleration-and-refresh",
-        "connections-and-connectors"
-      ],
-      "phases": [
-        "connect",
-        "harmonize",
-        "retrieve",
-        "automation",
-        "develop-package"
-      ]
-    },
-    {
-      "id": "page:920c98c85a4e44819bc0",
-      "sourceType": "help",
-      "source": "https://help.salesforce.com/s/articleView?id=data.c360_a_dg_granular_gov.htm&language=en_US&type=5",
-      "title": "Control Data Graph Access",
-      "identifier": "data.c360_a_dg_granular_gov.htm",
-      "depth": 2,
-      "parent": "data.c360_a_build_and_manage_data_graphs.htm",
-      "contentHash": "ad1af6e90593e00ffc21aa17a1408ec8a895916c0ebbf64822865611b4896669",
-      "status": "captured",
-      "type": "official-page",
-      "topics": [
-        "authentication-and-permissions",
-        "dmo-modeling-and-mapping",
-        "governance-and-security",
-        "query-and-sql"
-      ],
-      "phases": [
-        "connect",
-        "harmonize",
-        "govern",
-        "retrieve",
-        "develop-package"
-      ]
-    },
-    {
-      "id": "page:caa0fb9d8a2951bc336b",
-      "sourceType": "help",
-      "source": "https://help.salesforce.com/s/articleView?id=data.c360_a_dg_reapply_tags.htm&language=en_US&type=5",
-      "title": "Reapply Tags for a Data Graph",
-      "identifier": "data.c360_a_dg_reapply_tags.htm",
-      "depth": 3,
-      "parent": "data.c360_a_dg_granular_gov.htm",
-      "contentHash": "ad0b519464ab07723a883a04d5e7245c37f175f3c48aff97c6af019996e4c509",
-      "status": "captured",
-      "type": "official-page",
-      "topics": [
-        "dmo-modeling-and-mapping"
-      ],
-      "phases": [
-        "connect",
-        "harmonize"
       ]
     },
     {
@@ -6272,18 +6158,17 @@
       "identifier": "data.c360_a_limit_child_records_data_graph.htm",
       "depth": 2,
       "parent": "data.c360_a_build_and_manage_data_graphs.htm",
-      "contentHash": "d8a192260a9ee2592811e7802d81c0802b7c99e849804db9ee923cdb443886d4",
+      "contentHash": "53bd5f47448ceb229a4e4551146df7769e3cbcabdfc422e663d3caee92b85785",
       "status": "captured",
       "type": "official-page",
       "topics": [
-        "limits-and-considerations"
+        "dmo-modeling-and-mapping",
+        "limits-and-considerations",
+        "query-and-sql"
       ],
       "phases": [
-        "connect",
         "harmonize",
-        "retrieve",
-        "ai-search",
-        "develop-package"
+        "retrieve"
       ]
     },
     {
@@ -8275,8 +8160,8 @@
       "source": "https://help.salesforce.com/s/articleView?id=data.c360_a_record_caching_in_rt_data_graphs.htm&language=en_US&type=5",
       "title": "Record Caching and User Session Length in Real-Time Data Graphs",
       "identifier": "data.c360_a_record_caching_in_rt_data_graphs.htm",
-      "depth": 2,
-      "parent": "data.c360_a_build_and_manage_data_graphs.htm",
+      "depth": 3,
+      "parent": "data.c360_a_create_a_data_graph.htm",
       "contentHash": "01b34a55f0518cef8bf2ad1dfa199713667f1a5b7ac572056502cd240f23f831",
       "status": "captured",
       "type": "official-page",
@@ -8301,24 +8186,6 @@
       ],
       "phases": [
         "develop-package"
-      ]
-    },
-    {
-      "id": "page:706bab0f1bd2ae74f693",
-      "sourceType": "help",
-      "source": "https://help.salesforce.com/s/articleView?id=data.c360_a_refresh_a_data_graph.htm&language=en_US&type=5",
-      "title": "Refresh a Data Graph",
-      "identifier": "data.c360_a_refresh_a_data_graph.htm",
-      "depth": 2,
-      "parent": "data.c360_a_build_and_manage_data_graphs.htm",
-      "contentHash": "e4a3fab97e0d424054786e9024e85bb28e235febdf257e62612974e737634b38",
-      "status": "captured",
-      "type": "official-page",
-      "topics": [
-        "acceleration-and-refresh"
-      ],
-      "phases": [
-        "automation"
       ]
     },
     {
@@ -9458,8 +9325,8 @@
       "source": "https://help.salesforce.com/s/articleView?id=data.c360_a_sess_ext_data_graphs.htm&language=en_US&type=5",
       "title": "Session Extension in Real-Time Data Graphs",
       "identifier": "data.c360_a_sess_ext_data_graphs.htm",
-      "depth": 2,
-      "parent": "data.c360_a_build_and_manage_data_graphs.htm",
+      "depth": 4,
+      "parent": "data.c360_a_record_caching_in_rt_data_graphs.htm",
       "contentHash": "dedb56adf498bcc78bfc7ba980adf1ea1d7c3254cf9a7fbdf33e5634d4c94ab1",
       "status": "captured",
       "type": "official-page",
@@ -9849,14 +9716,12 @@
       "identifier": "data.c360_a_solutions.htm",
       "depth": 2,
       "parent": "data.c360_a_data_cloud.htm",
-      "contentHash": "2b8d23be8b82f69e00bcde75c81022aeac76b6a9347413f8387c8f54fa3ae3d0",
+      "contentHash": "5eec811ed1de168e1afe70b603ba8ec1a0259ab621f1f15038307cb79d3e7303",
       "status": "captured",
       "type": "official-page",
-      "topics": [
-        "segmentation-and-activation"
-      ],
+      "topics": [],
       "phases": [
-        "segment"
+        "retrieve"
       ]
     },
     {
@@ -9900,26 +9765,6 @@
       "phases": [
         "retrieve",
         "develop-package"
-      ]
-    },
-    {
-      "id": "page:5145fcd98098e2adf857",
-      "sourceType": "help",
-      "source": "https://help.salesforce.com/s/articleView?id=data.c360_a_streaming_dg.htm&language=en_US&type=5",
-      "title": "Streaming Data Graphs",
-      "identifier": "data.c360_a_streaming_dg.htm",
-      "depth": 2,
-      "parent": "data.c360_a_build_and_manage_data_graphs.htm",
-      "contentHash": "b26c157d5234c99fde1ab1da62465d03be00557f31733df43f66fa8451899f49",
-      "status": "captured",
-      "type": "official-page",
-      "topics": [
-        "acceleration-and-refresh",
-        "limits-and-considerations"
-      ],
-      "phases": [
-        "prepare",
-        "automation"
       ]
     },
     {
@@ -11440,7 +11285,7 @@
       "identifier": "/docs/data/data-cloud-code-ext/guide/invoke.html",
       "depth": 2,
       "parent": "Use Custom Script in Data 360",
-      "contentHash": "ae18977180d78aed0db2bfcaf861745332606c5983821110a4a30fde995379cc",
+      "contentHash": "f7db19df961e849e125d4d1bc617010a7d50285ab1fc1caf8f4a69c1a25000df",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -75128,17 +74973,20 @@
       "identifier": "/docs/data/data-cloud-int/guide/c360-a-awss3-connector-idp-settings.html",
       "depth": 5,
       "parent": "Set Up Amazon S3 Connection",
-      "contentHash": "3bcacdbaf6422d06ebdc32bf384abc1b6d46a4e0b29a39ce4326fbcc3c7d638c",
+      "contentHash": "6b2e7bc5f3d68ff34e6339d81007cf34650efac0e3b0dfe45bb1fe2b409430dc",
       "status": "captured",
       "type": "official-page",
       "topics": [
         "authentication-and-permissions",
-        "connections-and-connectors"
+        "connections-and-connectors",
+        "segmentation-and-activation"
       ],
       "phases": [
         "connect",
         "harmonize",
         "govern",
+        "segment",
+        "act",
         "develop-package"
       ],
       "guideFamily": "integration",
@@ -75200,7 +75048,7 @@
       "identifier": "/docs/data/data-cloud-int/guide/c360-a-awss3-udlo.html",
       "depth": 4,
       "parent": "Amazon S3 Storage Connector",
-      "contentHash": "86ccf89e027cd7462e295767336a625d2e1d9a2e3ec0e187442d468ad9c61ce1",
+      "contentHash": "23c8b90abb8759766e21010673186ca51dbf65775be30cd4ae6597755fd5499e",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -75215,6 +75063,7 @@
         "prepare",
         "harmonize",
         "govern",
+        "retrieve",
         "insight",
         "ai-search",
         "automation",
@@ -75257,10 +75106,11 @@
       "identifier": "/docs/data/data-cloud-int/guide/c360-a-azure-udlo.html",
       "depth": 4,
       "parent": "Azure Storage Connector",
-      "contentHash": "d4e6305226e63eb57e72b9704e11985b3bff0aa1a442fb0854f4fa289b911ef4",
+      "contentHash": "44a7ddf5f5b2db40b628fe8c929c48ebe0aafc5c34f62f97e8f1c3ca719a897b",
       "status": "captured",
       "type": "official-page",
       "topics": [
+        "acceleration-and-refresh",
         "authentication-and-permissions",
         "connections-and-connectors",
         "data-streams-and-ingestion",
@@ -82139,10 +81989,11 @@
       "identifier": "/docs/data/data-cloud-int/guide/c360-a-gcs-udlo.html",
       "depth": 4,
       "parent": "Google Cloud Storage Connector",
-      "contentHash": "68215b5666b3db88afef005aca6dcb02109c16219aa5ab7553007e54fa6ecb1d",
+      "contentHash": "8859d39340a0e01f97ca38d20dfedcab743899c2970b3d758b13908e0dbec824",
       "status": "captured",
       "type": "official-page",
       "topics": [
+        "acceleration-and-refresh",
         "authentication-and-permissions",
         "connections-and-connectors",
         "data-streams-and-ingestion",
@@ -82154,6 +82005,7 @@
         "prepare",
         "harmonize",
         "govern",
+        "retrieve",
         "insight",
         "ai-search",
         "automation",
@@ -85458,7 +85310,7 @@
       "identifier": "/docs/data/data-cloud-int/guide/c360-a-microsoftdynamics365-connector.html",
       "depth": 3,
       "parent": "Microsoft Integration",
-      "contentHash": "5b213ea8aa247fb1c617676b5a41e081305283f46376e489afac2f7c184110de",
+      "contentHash": "e099d2688d543d44810dd15feaffb0dc175180fa6f5e8e2f597470538362fc6f",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -85487,7 +85339,7 @@
       "identifier": "/docs/data/data-cloud-int/guide/c360-a-microsoftdynamics365-cred.html",
       "depth": 4,
       "parent": "Microsoft Dynamics 365 Connector",
-      "contentHash": "11b2566144b2413e52cad70b5a9f8a7789f5c845f4237861ec5eb1f919f93aba",
+      "contentHash": "8739bf58e671a4ea52fae4876a6c1eef7e1865f5d66d53f1705ea4f6e94fc49f",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -87644,6 +87496,29 @@
         "connect",
         "prepare",
         "ai-search",
+        "develop-package"
+      ],
+      "guideFamily": "integration",
+      "extractionMethod": "sf-docs-extractor"
+    },
+    {
+      "id": "page:1825d7a731dc0b9509a0",
+      "sourceType": "developer",
+      "source": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-microsoftdynamics365-connection.html",
+      "title": "Prepare a Microsoft Dynamics 365 Connection | Data 360 Integrations | Data 360 Integration Guide | Salesforce Developers",
+      "identifier": "/docs/data/data-cloud-int/guide/c360-a-prepare-microsoftdynamics365-connection.html",
+      "depth": 4,
+      "parent": "Microsoft Dynamics 365 Connector",
+      "contentHash": "80d798dadfc3eb7ecaa45c057aa3b8cb812c24a2f5789bcfed4460dab7f48288",
+      "status": "captured",
+      "type": "official-page",
+      "topics": [
+        "authentication-and-permissions",
+        "connections-and-connectors"
+      ],
+      "phases": [
+        "connect",
+        "govern",
         "develop-package"
       ],
       "guideFamily": "integration",
@@ -91708,7 +91583,7 @@
       "identifier": "/docs/data/data-cloud-int/guide/c360-a-set-up-microsoftdynamics365-connection.html",
       "depth": 4,
       "parent": "Microsoft Dynamics 365 Connector",
-      "contentHash": "44fca6a906cfc3f99517f9935c35dbe9d5623fcbdec0f572203b405197ad7079",
+      "contentHash": "cf5c178f0c1dc390afbaf9b9bb6e887361e768c0e8ecb6d7304c48515145ba95",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -99624,91 +99499,6 @@
       "type": "covers-topic"
     },
     {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "phase:connect",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "skill:sf-datacloud-connect",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "phase:prepare",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "skill:sf-datacloud-prepare",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "phase:harmonize",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "skill:sf-datacloud-harmonize",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "phase:retrieve",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "skill:sf-datacloud-retrieve",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "phase:ai-search",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "skill:sf-datacloud-unstructured-retrieval",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "phase:automation",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "skill:sf-datacloud-automation",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "topic:e7ea8f67ea4f832734ba",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "topic:9c6c5c406d2987759016",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "topic:ce4520d1ac2195ac504e",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "topic:d742eeaca67918a86fc7",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:21a81158ddad2a7c355e",
-      "to": "topic:2ce6dd21df02c816e9fa",
-      "type": "covers-topic"
-    },
-    {
       "from": "page:6ff08b5482ee1669978f",
       "to": "phase:connect",
       "type": "covers-phase"
@@ -100060,16 +99850,6 @@
     },
     {
       "from": "page:abac0b3d84749e15654b",
-      "to": "phase:prepare",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:abac0b3d84749e15654b",
-      "to": "skill:sf-datacloud-prepare",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:abac0b3d84749e15654b",
       "to": "phase:retrieve",
       "type": "covers-phase"
     },
@@ -100090,16 +99870,6 @@
     },
     {
       "from": "page:abac0b3d84749e15654b",
-      "to": "phase:automation",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:abac0b3d84749e15654b",
-      "to": "skill:sf-datacloud-automation",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:abac0b3d84749e15654b",
       "to": "phase:develop-package",
       "type": "covers-phase"
     },
@@ -100110,7 +99880,7 @@
     },
     {
       "from": "page:abac0b3d84749e15654b",
-      "to": "topic:e7ea8f67ea4f832734ba",
+      "to": "topic:d742eeaca67918a86fc7",
       "type": "covers-topic"
     },
     {
@@ -100695,22 +100465,27 @@
     },
     {
       "from": "page:7f1df479a2f3c55e0378",
-      "to": "phase:automation",
+      "to": "phase:govern",
       "type": "covers-phase"
     },
     {
       "from": "page:7f1df479a2f3c55e0378",
-      "to": "skill:sf-datacloud-automation",
+      "to": "skill:sf-datacloud-governance",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:7f1df479a2f3c55e0378",
+      "to": "phase:retrieve",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:7f1df479a2f3c55e0378",
+      "to": "skill:sf-datacloud-retrieve",
       "type": "informs-skill"
     },
     {
       "from": "page:7f1df479a2f3c55e0378",
       "to": "topic:4928545f731428a22568",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:7f1df479a2f3c55e0378",
-      "to": "topic:6349fe42518ab76df8c6",
       "type": "covers-topic"
     },
     {
@@ -104481,21 +104256,6 @@
     {
       "from": "page:c0a641182510d2f1995c",
       "to": "topic:ea0378d9eb63192ad390",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:cc64b8dc7222059c6eac",
-      "to": "phase:automation",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:cc64b8dc7222059c6eac",
-      "to": "skill:sf-datacloud-automation",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:cc64b8dc7222059c6eac",
-      "to": "topic:e7ea8f67ea4f832734ba",
       "type": "covers-topic"
     },
     {
@@ -106079,161 +105839,6 @@
       "type": "covers-topic"
     },
     {
-      "from": "page:86c1e62e74036f2c8ada",
-      "to": "phase:connect",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:86c1e62e74036f2c8ada",
-      "to": "skill:sf-datacloud-connect",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:86c1e62e74036f2c8ada",
-      "to": "phase:harmonize",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:86c1e62e74036f2c8ada",
-      "to": "skill:sf-datacloud-harmonize",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:86c1e62e74036f2c8ada",
-      "to": "phase:retrieve",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:86c1e62e74036f2c8ada",
-      "to": "skill:sf-datacloud-retrieve",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:86c1e62e74036f2c8ada",
-      "to": "phase:automation",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:86c1e62e74036f2c8ada",
-      "to": "skill:sf-datacloud-automation",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:86c1e62e74036f2c8ada",
-      "to": "phase:develop-package",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:86c1e62e74036f2c8ada",
-      "to": "skill:sf-datacloud",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:86c1e62e74036f2c8ada",
-      "to": "topic:e7ea8f67ea4f832734ba",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:86c1e62e74036f2c8ada",
-      "to": "topic:4928545f731428a22568",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "phase:connect",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "skill:sf-datacloud-connect",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "phase:harmonize",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "skill:sf-datacloud-harmonize",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "phase:govern",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "skill:sf-datacloud-governance",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "phase:retrieve",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "skill:sf-datacloud-retrieve",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "phase:develop-package",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "skill:sf-datacloud",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "topic:887f46838f835a068a51",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "topic:ce4520d1ac2195ac504e",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "topic:ea0378d9eb63192ad390",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:920c98c85a4e44819bc0",
-      "to": "topic:2ce6dd21df02c816e9fa",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:caa0fb9d8a2951bc336b",
-      "to": "phase:connect",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:caa0fb9d8a2951bc336b",
-      "to": "skill:sf-datacloud-connect",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:caa0fb9d8a2951bc336b",
-      "to": "phase:harmonize",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:caa0fb9d8a2951bc336b",
-      "to": "skill:sf-datacloud-harmonize",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:caa0fb9d8a2951bc336b",
-      "to": "topic:ce4520d1ac2195ac504e",
-      "type": "covers-topic"
-    },
-    {
       "from": "page:5a9eac53264090b693a4",
       "to": "phase:connect",
       "type": "covers-phase"
@@ -109560,16 +109165,6 @@
     },
     {
       "from": "page:2287871240a6006490bb",
-      "to": "phase:connect",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:2287871240a6006490bb",
-      "to": "skill:sf-datacloud-connect",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:2287871240a6006490bb",
       "to": "phase:harmonize",
       "type": "covers-phase"
     },
@@ -109590,27 +109185,17 @@
     },
     {
       "from": "page:2287871240a6006490bb",
-      "to": "phase:ai-search",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:2287871240a6006490bb",
-      "to": "skill:sf-datacloud-unstructured-retrieval",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:2287871240a6006490bb",
-      "to": "phase:develop-package",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:2287871240a6006490bb",
-      "to": "skill:sf-datacloud",
-      "type": "informs-skill"
+      "to": "topic:ce4520d1ac2195ac504e",
+      "type": "covers-topic"
     },
     {
       "from": "page:2287871240a6006490bb",
       "to": "topic:d742eeaca67918a86fc7",
+      "type": "covers-topic"
+    },
+    {
+      "from": "page:2287871240a6006490bb",
+      "to": "topic:2ce6dd21df02c816e9fa",
       "type": "covers-topic"
     },
     {
@@ -113404,21 +112989,6 @@
       "type": "covers-topic"
     },
     {
-      "from": "page:706bab0f1bd2ae74f693",
-      "to": "phase:automation",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:706bab0f1bd2ae74f693",
-      "to": "skill:sf-datacloud-automation",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:706bab0f1bd2ae74f693",
-      "to": "topic:e7ea8f67ea4f832734ba",
-      "type": "covers-topic"
-    },
-    {
       "from": "page:cc60f245cc0dd98cc571",
       "to": "phase:connect",
       "type": "covers-phase"
@@ -116415,18 +115985,13 @@
     },
     {
       "from": "page:5002e17483b0272836ea",
-      "to": "phase:segment",
+      "to": "phase:retrieve",
       "type": "covers-phase"
     },
     {
       "from": "page:5002e17483b0272836ea",
-      "to": "skill:sf-datacloud-segment",
+      "to": "skill:sf-datacloud-retrieve",
       "type": "informs-skill"
-    },
-    {
-      "from": "page:5002e17483b0272836ea",
-      "to": "topic:c540fe881d8abc9db35d",
-      "type": "covers-topic"
     },
     {
       "from": "page:6e21e604020bde4173b0",
@@ -116516,36 +116081,6 @@
     {
       "from": "page:9e20f2ee7d8f53dd4f67",
       "to": "topic:2ce6dd21df02c816e9fa",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:5145fcd98098e2adf857",
-      "to": "phase:prepare",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:5145fcd98098e2adf857",
-      "to": "skill:sf-datacloud-prepare",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:5145fcd98098e2adf857",
-      "to": "phase:automation",
-      "type": "covers-phase"
-    },
-    {
-      "from": "page:5145fcd98098e2adf857",
-      "to": "skill:sf-datacloud-automation",
-      "type": "informs-skill"
-    },
-    {
-      "from": "page:5145fcd98098e2adf857",
-      "to": "topic:e7ea8f67ea4f832734ba",
-      "type": "covers-topic"
-    },
-    {
-      "from": "page:5145fcd98098e2adf857",
-      "to": "topic:d742eeaca67918a86fc7",
       "type": "covers-topic"
     },
     {
@@ -206470,6 +206005,26 @@
     },
     {
       "from": "page:31a0aa78a660aeeaa196",
+      "to": "phase:segment",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:31a0aa78a660aeeaa196",
+      "to": "skill:sf-datacloud-segment",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:31a0aa78a660aeeaa196",
+      "to": "phase:act",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:31a0aa78a660aeeaa196",
+      "to": "skill:sf-datacloud-act",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:31a0aa78a660aeeaa196",
       "to": "phase:develop-package",
       "type": "covers-phase"
     },
@@ -206486,6 +206041,11 @@
     {
       "from": "page:31a0aa78a660aeeaa196",
       "to": "topic:4928545f731428a22568",
+      "type": "covers-topic"
+    },
+    {
+      "from": "page:31a0aa78a660aeeaa196",
+      "to": "topic:c540fe881d8abc9db35d",
       "type": "covers-topic"
     },
     {
@@ -206636,6 +206196,16 @@
     {
       "from": "page:6f82cfdce006bd28386c",
       "to": "skill:sf-datacloud-governance",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:6f82cfdce006bd28386c",
+      "to": "phase:retrieve",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:6f82cfdce006bd28386c",
+      "to": "skill:sf-datacloud-retrieve",
       "type": "informs-skill"
     },
     {
@@ -206867,6 +206437,11 @@
       "from": "page:a29e4bf4acf6592a82c3",
       "to": "skill:sf-datacloud",
       "type": "informs-skill"
+    },
+    {
+      "from": "page:a29e4bf4acf6592a82c3",
+      "to": "topic:e7ea8f67ea4f832734ba",
+      "type": "covers-topic"
     },
     {
       "from": "page:a29e4bf4acf6592a82c3",
@@ -226855,6 +226430,16 @@
     },
     {
       "from": "page:925849d646fa40e39776",
+      "to": "phase:retrieve",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:925849d646fa40e39776",
+      "to": "skill:sf-datacloud-retrieve",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:925849d646fa40e39776",
       "to": "phase:insight",
       "type": "covers-phase"
     },
@@ -226892,6 +226477,11 @@
       "from": "page:925849d646fa40e39776",
       "to": "skill:sf-datacloud",
       "type": "informs-skill"
+    },
+    {
+      "from": "page:925849d646fa40e39776",
+      "to": "topic:e7ea8f67ea4f832734ba",
+      "type": "covers-topic"
     },
     {
       "from": "page:925849d646fa40e39776",
@@ -240311,6 +239901,51 @@
     {
       "from": "page:778b66597fe7dfdbc652",
       "to": "page:ab74357cf53379349f22",
+      "type": "discovered-from"
+    },
+    {
+      "from": "page:1825d7a731dc0b9509a0",
+      "to": "phase:connect",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:1825d7a731dc0b9509a0",
+      "to": "skill:sf-datacloud-connect",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:1825d7a731dc0b9509a0",
+      "to": "phase:govern",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:1825d7a731dc0b9509a0",
+      "to": "skill:sf-datacloud-governance",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:1825d7a731dc0b9509a0",
+      "to": "phase:develop-package",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:1825d7a731dc0b9509a0",
+      "to": "skill:sf-datacloud",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:1825d7a731dc0b9509a0",
+      "to": "topic:887f46838f835a068a51",
+      "type": "covers-topic"
+    },
+    {
+      "from": "page:1825d7a731dc0b9509a0",
+      "to": "topic:4928545f731428a22568",
+      "type": "covers-topic"
+    },
+    {
+      "from": "page:1825d7a731dc0b9509a0",
+      "to": "page:4ec991836462d5e1dec6",
       "type": "discovered-from"
     },
     {
