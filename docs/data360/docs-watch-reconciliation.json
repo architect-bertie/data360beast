@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-07T14:05:01.509637+00:00",
+  "generatedAt": "2026-12-07T16:39:33.285636+00:00",
   "scope": {
     "helpSeed": "https://help.salesforce.com/s/articleView?id=data.c360_a_product_considerations.htm&language=en_US&type=5",
     "developerCenter": "https://developer.salesforce.com/developer-centers/data-cloud",
@@ -17,11 +17,11 @@
     "developerPages": 3879,
     "developerCaptured": 1024,
     "developerCataloged": 2855,
-    "newPages": 1,
-    "removedPages": 7,
-    "changedPages": 16,
+    "newPages": 0,
+    "removedPages": 0,
+    "changedPages": 0,
     "rehashedPages": 0,
-    "staleReferences": 7,
+    "staleReferences": 0,
     "uncoveredTopics": 0,
     "uncoveredPhases": 0,
     "extractionFailures": 0
@@ -82,57 +82,13 @@
       "cataloged": 0
     }
   },
-  "newPages": [
-    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-microsoftdynamics365-connection.html"
-  ],
-  "removedPages": [
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_graphs.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_data_graph_refresh_history.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_dg_data_drift.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_dg_granular_gov.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_dg_reapply_tags.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_refresh_a_data_graph.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_streaming_dg.htm&language=en_US&type=5"
-  ],
-  "changedPages": [
-    "https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/invoke.html",
-    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-awss3-connector-idp-settings.html",
-    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-awss3-udlo.html",
-    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-azure-udlo.html",
-    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-gcs-udlo.html",
-    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-microsoftdynamics365-connector.html",
-    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-microsoftdynamics365-cred.html",
-    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-microsoftdynamics365-connection.html",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_build_and_manage_data_graphs.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_companion_connection_delete.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_companion_connections.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_connect_external_activation_platform.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_connectors.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_dc_resources.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_limit_child_records_data_graph.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_solutions.htm&language=en_US&type=5"
-  ],
+  "newPages": [],
+  "removedPages": [],
+  "changedPages": [],
   "rehashedPages": [],
-  "staleBeastReferences": [
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_data_graphs.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_data_graph_refresh_history.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_dg_data_drift.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_dg_granular_gov.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_dg_reapply_tags.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_refresh_a_data_graph.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_streaming_dg.htm&language=en_US&type=5"
-  ],
+  "staleBeastReferences": [],
   "uncoveredTopics": [],
   "uncoveredPhases": [],
   "extractionFailures": [],
-  "candidateDiscrepancies": [
-    {
-      "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_build_and_manage_data_graphs.htm&language=en_US&type=5",
-      "reason": "changed source touches limits, permissions, licensing, availability, or behavior-sensitive guidance"
-    },
-    {
-      "url": "https://help.salesforce.com/s/articleView?id=data.c360_a_limit_child_records_data_graph.htm&language=en_US&type=5",
-      "reason": "changed source touches limits, permissions, licensing, availability, or behavior-sensitive guidance"
-    }
-  ]
+  "candidateDiscrepancies": []
 }
