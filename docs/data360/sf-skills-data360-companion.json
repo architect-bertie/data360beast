@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0",
   "name": "Salesforce sf-skills Data 360 Companion Contract",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "purpose": "Machine-readable contract for using the Salesforce sf-skills repository as a Data 360 execution and debugging companion to Data360 Beast without vendoring upstream skill content.",
   "upstream": {
     "repository": "https://github.com/forcedotcom/sf-skills",
     "packageName": "@salesforce/afv-skills",
-    "observedPackageVersion": "1.72.0",
-    "observedRef": "b757b21a206bd963b747f9088e147f2fb777986a",
-    "observedRefDate": "2026-12-01",
+    "observedPackageVersion": "1.73.2",
+    "observedRef": "52bfe20111596663344e5592398389da8ffce596",
+    "observedRefDate": "2026-12-07",
     "license": "CC-BY-NC-4.0",
     "installRoot": "skills/"
   },
