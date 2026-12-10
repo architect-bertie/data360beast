@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-07T16:39:33.285636+00:00",
+  "generatedAt": "2026-12-10T18:40:31.949832+00:00",
   "scope": {
     "helpSeed": "https://help.salesforce.com/s/articleView?id=data.c360_a_product_considerations.htm&language=en_US&type=5",
     "developerCenter": "https://developer.salesforce.com/developer-centers/data-cloud",
@@ -12,14 +12,14 @@
     "contentHashContract": "crawler-content-sha256-v1"
   },
   "summary": {
-    "currentPages": 4363,
-    "helpPages": 484,
-    "developerPages": 3879,
-    "developerCaptured": 1024,
+    "currentPages": 4372,
+    "helpPages": 486,
+    "developerPages": 3886,
+    "developerCaptured": 1031,
     "developerCataloged": 2855,
-    "newPages": 0,
-    "removedPages": 0,
-    "changedPages": 0,
+    "newPages": 10,
+    "removedPages": 1,
+    "changedPages": 38,
     "rehashedPages": 0,
     "staleReferences": 0,
     "uncoveredTopics": 0,
@@ -27,8 +27,8 @@
     "extractionFailures": 0
   },
   "sourceCounts": {
-    "help": 484,
-    "developer": 3879
+    "help": 486,
+    "developer": 3886
   },
   "developerFamilies": {
     "code-extension": {
@@ -67,8 +67,8 @@
       "cataloged": 0
     },
     "integration": {
-      "total": 882,
-      "captured": 882,
+      "total": 889,
+      "captured": 889,
       "cataloged": 0
     },
     "query-guide": {
@@ -82,13 +82,78 @@
       "cataloged": 0
     }
   },
-  "newPages": [],
-  "removedPages": [],
-  "changedPages": [],
+  "newPages": [
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-amplitude-connector.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-amplitude-data-stream.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-mixpanel-data-stream.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-mixpanel-connector.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-amplitude-connection.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-prepare-mixpanel-connection.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-amplitude-connection.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-mixpanel-connection.html",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_problem_records.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_sfr_v3_small.htm&language=en_US&type=5"
+  ],
+  "removedPages": [
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-googlespanner-cred.html"
+  ],
+  "changedPages": [
+    "https://developer.salesforce.com/docs/data/connectapi/references",
+    "https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/configure-dlo-schema.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/configure-dmo-schema.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-apacheimpala-connector.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-apacheimpala-data-stream.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-cockroachdb-data-stream.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-enterprisedb-data-stream.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-googledrive-unstructured-udlo.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-googlespanner-data-stream.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-greenplum-data-stream.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-microsoftsharepoint-spsa-udlo.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-create-microsoftsharepoint-udlo.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-enterprisedb-connector.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-google-integration.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-googledrive-unstructured-connector-limitations.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-googlespanner-connector.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-greenplum-connector.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-microsoftsharepoint-unstructured-connector-limitations.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-redshift-connector.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-apacheimpala-connection.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-cockroachdb-connection.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-enterprisedb-connection.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-googlespanner-connection.html",
+    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-set-up-greenplum-connection.html",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_approximate_segment_population.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_billing_considerations_for_segmentation.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_connect_external_activation_platform.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_data_explorer.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_dc_blogs.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_dc_resources.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_identity_resolution_ruleset_create.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_marketing_agent.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_marketing_agent_build_segment.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_resolution_summary.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_manage.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_types.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_view_search_index.htm&language=en_US&type=5",
+    "https://help.salesforce.com/s/articleView?id=data.c360_a_unstructured_data_connect_content_document.htm&language=en_US&type=5"
+  ],
   "rehashedPages": [],
   "staleBeastReferences": [],
   "uncoveredTopics": [],
   "uncoveredPhases": [],
   "extractionFailures": [],
-  "candidateDiscrepancies": []
+  "candidateDiscrepancies": [
+    {
+      "url": "https://developer.salesforce.com/docs/data/connectapi/references",
+      "reason": "changed source touches limits, permissions, licensing, availability, or behavior-sensitive guidance"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-googledrive-unstructured-connector-limitations.html",
+      "reason": "changed source touches limits, permissions, licensing, availability, or behavior-sensitive guidance"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-microsoftsharepoint-unstructured-connector-limitations.html",
+      "reason": "changed source touches limits, permissions, licensing, availability, or behavior-sensitive guidance"
+    }
+  ]
 }
