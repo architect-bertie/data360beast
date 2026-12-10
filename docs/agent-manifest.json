@@ -194,8 +194,8 @@
       "name": "salesforce-sf-skills-data360",
       "repository": "https://github.com/forcedotcom/sf-skills",
       "packageName": "@salesforce/afv-skills",
-      "observedPackageVersion": "1.72.0",
-      "observedRef": "b757b21a206bd963b747f9088e147f2fb777986a",
+      "observedPackageVersion": "1.74.0",
+      "observedRef": "17cd7cfdf33347e1d2ae129e54e6c324b5cc080c",
       "installMode": "subset",
       "scope": "data360-only",
       "contract": "https://architect-bertie.github.io/data360beast/data360/sf-skills-data360-companion.json",
@@ -227,16 +227,16 @@
     "RAG debug chain and evaluation metrics"
   ],
   "officialDocIndexes": {
-    "helpSalesforcePages": 491,
+    "helpSalesforcePages": 486,
     "helpDocsDistilled": 64,
-    "developerSalesforceGuidePages": 1023,
+    "developerSalesforceGuidePages": 1031,
     "connectorPagesCataloged": 140,
     "publicModelGalleryDiagramsAnalyzed": 14,
     "ragBestPracticePdfPagesAnalyzed": 45,
     "ragDiagramsAndScreenshotsAnalyzed": 8,
-    "officialPagesIndexed": 4369,
+    "officialPagesIndexed": 4372,
     "rawCorpusPublished": false,
-    "developerSalesforcePagesIndexed": 3878,
+    "developerSalesforcePagesIndexed": 3886,
     "developerReferencePagesCataloged": 2855
   },
   "proofArtifactStats": {
@@ -281,5 +281,5 @@
     "overall": 9.9
   },
   "publicBoundary": "No raw Salesforce Help exports, generated caches, lab data, raw Labs payload dumps, credentials, or org-specific metadata are published.",
-  "lastReviewed": "2026-12-01"
+  "lastReviewed": "2026-12-10"
 }

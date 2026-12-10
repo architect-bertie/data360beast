@@ -118,8 +118,8 @@
       "name": "salesforce-sf-skills-data360",
       "repository": "https://github.com/forcedotcom/sf-skills",
       "packageName": "@salesforce/afv-skills",
-      "observedPackageVersion": "1.72.0",
-      "observedRef": "b757b21a206bd963b747f9088e147f2fb777986a",
+      "observedPackageVersion": "1.74.0",
+      "observedRef": "17cd7cfdf33347e1d2ae129e54e6c324b5cc080c",
       "installMode": "subset",
       "scope": "data360-only",
       "contract": "docs/data360/sf-skills-data360-companion.json",
@@ -209,13 +209,13 @@
     "overallScore": 9.9
   },
   "publicBoundary": "This repository intentionally excludes raw Salesforce Help exports, generated caches, lab data, raw Labs payload dumps, credentials, and org-specific metadata.",
-  "lastReviewed": "2026-12-01",
+  "lastReviewed": "2026-12-10",
   "sourceStats": {
-    "helpDocsAnalyzed": 491,
-    "developerGuidePagesAnalyzed": 1023,
-    "developerPagesIndexed": 3878,
+    "helpDocsAnalyzed": 486,
+    "developerGuidePagesAnalyzed": 1031,
+    "developerPagesIndexed": 3886,
     "developerReferencePagesCataloged": 2855,
-    "officialDocsIndexed": 4369,
+    "officialDocsIndexed": 4372,
     "docSyncedBlocksTotal": 46,
     "proofLedgerEntries": 19
   }
