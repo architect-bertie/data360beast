@@ -30,6 +30,36 @@ VALIDATE_SPEC.loader.exec_module(validate_docs_watch)
 
 
 class DocsWatchTests(unittest.TestCase):
+    def test_help_retry_recovers_and_exhaustion_fails_closed(self):
+        with tempfile.TemporaryDirectory() as raw:
+            root = Path(raw)
+            extractors = root / "dist/extractors"
+            extractors.mkdir(parents=True)
+            (root / "package.json").write_text('{"type":"module"}')
+            (extractors / "index.js").write_text('export async function scrape() {}')
+            (extractors / "base.js").write_text('export async function closeBrowser() {}')
+            preload = root / "timers.mjs"
+            preload.write_text('globalThis.setTimeout = (callback, delay) => { '
+                               'console.error("retry-delay=" + delay); callback(); };')
+            for failures, succeeds in ((4, True), (5, False)):
+                with self.subTest(failures=failures):
+                    (extractors / "help-sf.js").write_text(
+                        'let attempts = 0; export class HelpSfExtractor { async extract(url) {'
+                        f'if (++attempts <= {failures}) throw new Error("fetch failed");'
+                        'return {url, title: "Evidence", markdown: "Official evidence. ".repeat(50),'
+                        'cached: false, extractedAt: "now"}; }}'
+                    )
+                    output = root / str(failures)
+                    result = subprocess.run([
+                        "node", "--import", str(preload), str(ROOT / "tools/sf_docs_help_crawl.mjs"),
+                        "--refresh", "--max-pages", "1", "--outdir", str(output),
+                    ], env={**os.environ, "SF_DOCS_MCP_ROOT": str(root)},
+                        capture_output=True, text=True)
+                    self.assertEqual(result.returncode == 0, succeeds, result.stderr)
+                    self.assertEqual((output / "manifest.json").exists(), succeeds)
+                    for delay in (5000, 15000, 45000, 135000):
+                        self.assertIn(f"retry-delay={delay}\n", result.stderr)
+
     def test_metadata_syncs_companions_after_drift_and_on_recovery(self):
         for changed in (True, False):
             with self.subTest(changed=changed), tempfile.TemporaryDirectory() as raw:

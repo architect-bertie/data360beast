@@ -141,9 +141,10 @@ async function extractWithRetry(url, refresh) {
     try {
       return refresh ? await helpExtractor.extract(url) : await scrape(url);
     } catch (error) {
-      if (attempt >= 4) throw error;
-      process.stderr.write(`Help extraction failed (attempt ${attempt}/4): ${url}: ${error.message}\n`);
-      await new Promise((resolve) => setTimeout(resolve, 1000 * 2 ** (attempt - 1)));
+      if (attempt >= 5) throw error;
+      const delayMs = 5000 * 3 ** (attempt - 1);
+      process.stderr.write(`Help extraction failed (attempt ${attempt}/5; retry in ${delayMs / 1000}s): ${url}: ${error.message}\n`);
+      await new Promise((resolve) => setTimeout(resolve, delayMs));
     }
   }
 }

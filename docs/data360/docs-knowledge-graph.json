@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.2",
-  "generatedAt": "2026-12-10T18:40:31.949832+00:00",
+  "generatedAt": "2026-12-14T17:22:09.572611+00:00",
   "scope": {
     "helpSeed": "https://help.salesforce.com/s/articleView?id=data.c360_a_product_considerations.htm&language=en_US&type=5",
     "developerCenter": "https://developer.salesforce.com/developer-centers/data-cloud",
@@ -2101,7 +2101,7 @@
       "identifier": "data.c360_a_connect_external_activation_platform.htm",
       "depth": 2,
       "parent": "data.c360_a_data_target_configuration_in_data_cloud.htm",
-      "contentHash": "9b6daf8ba5782290fccfb2066b59b74cacf98a3a0df08cbdf95481965e6ae21e",
+      "contentHash": "55320dbdf348db611d9d59e4cc24f7b3b8ce3f2593280d9026de5c1a2e876006",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -4055,7 +4055,7 @@
       "identifier": "data.c360_a_data_usage_data_space_attribution.htm",
       "depth": 2,
       "parent": "data.c360_a_licenses_billing_limits.htm",
-      "contentHash": "7e0fa82952078b3d79423cd40e51a503c720b0049a3146f4befb3073237301d0",
+      "contentHash": "34500666b20dee1f86a04e540ed5b4761f58013444b26fd0e79e8afd748a4a6b",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -4354,7 +4354,7 @@
       "identifier": "data.c360_a_dc_resources.htm",
       "depth": 2,
       "parent": "data.c360_a_data_cloud.htm",
-      "contentHash": "96308d46ad3f36506c14e60468f59bb491f67db54461d9d42fbb0a93fca8a20b",
+      "contentHash": "c1cdd0ed41b657781ea9d58b503de50f7c337838fbbaccbb3523eb5ba8265907",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -10644,7 +10644,7 @@
       "identifier": "/docs/data/connectapi/guide",
       "depth": 0,
       "parent": null,
-      "contentHash": "f397bdf30e31bb368bbb9721f82f3b00aa13af62ac502a08f0f4da7dafeeb73b",
+      "contentHash": "23e95a6463a94f1f652edaa273eb779dc378c5ec2d8f73ae85897dc9de4c0aca",
       "status": "captured",
       "type": "official-page",
       "topics": [],
@@ -10714,10 +10714,10 @@
       "id": "page:ac8aaf7b886476ab715e",
       "sourceType": "developer",
       "source": "https://developer.salesforce.com/docs/data/connectapi/guide/deploy-data-kit-payloads.html",
-      "title": "Supported Component Types for Data Kit Deployment | Data 360 Connect REST API | Salesforce Developers",
+      "title": "Supported Component Types for Data Kit Deployment | Implementation Support | Data 360 Connect REST API | Salesforce Developers",
       "identifier": "/docs/data/connectapi/guide/deploy-data-kit-payloads.html",
-      "depth": 0,
-      "parent": null,
+      "depth": 1,
+      "parent": "Implementation Support",
       "contentHash": "8affa546170feccdfff90c9600ecc9bb4bf0fd23b033648dcb1cd6193ed22990",
       "status": "captured",
       "type": "official-page",
@@ -10769,10 +10769,10 @@
       "id": "page:7746a64e133a3201cd42",
       "sourceType": "developer",
       "source": "https://developer.salesforce.com/docs/data/connectapi/guide/features_cdp_dbt_validations.html",
-      "title": "Supported Validations for DBT Segments | Data 360 Connect REST API | Salesforce Developers",
+      "title": "Supported Validations for DBT Segments | Implementation Support | Data 360 Connect REST API | Salesforce Developers",
       "identifier": "/docs/data/connectapi/guide/features_cdp_dbt_validations.html",
-      "depth": 0,
-      "parent": null,
+      "depth": 1,
+      "parent": "Implementation Support",
       "contentHash": "b3ff90b6a28f1d391188cb01bec5d54f89c61a4b0d6e2240916203f97898bad5",
       "status": "captured",
       "type": "official-page",
@@ -10801,7 +10801,7 @@
       "identifier": "/docs/data/connectapi/guide/get-started.html",
       "depth": 0,
       "parent": null,
-      "contentHash": "f397bdf30e31bb368bbb9721f82f3b00aa13af62ac502a08f0f4da7dafeeb73b",
+      "contentHash": "23e95a6463a94f1f652edaa273eb779dc378c5ec2d8f73ae85897dc9de4c0aca",
       "status": "captured",
       "type": "official-page",
       "topics": [],
@@ -10809,6 +10809,31 @@
         "connect",
         "prepare",
         "retrieve",
+        "develop-package"
+      ],
+      "guideFamily": "connect-rest-api-guide",
+      "extractionMethod": "sf-docs-extractor"
+    },
+    {
+      "id": "page:5a88aae056d128d48aa6",
+      "sourceType": "developer",
+      "source": "https://developer.salesforce.com/docs/data/connectapi/guide/implementation-support.html",
+      "title": "Implementation Support | Data 360 Connect REST API | Salesforce Developers",
+      "identifier": "/docs/data/connectapi/guide/implementation-support.html",
+      "depth": 0,
+      "parent": null,
+      "contentHash": "04f76416165404732c4b8ddbfb500b9d679a7816a5b7c2a0dff6955dfd6d2154",
+      "status": "captured",
+      "type": "official-page",
+      "topics": [
+        "packaging-and-deployment",
+        "segmentation-and-activation"
+      ],
+      "phases": [
+        "connect",
+        "retrieve",
+        "segment",
+        "act",
         "develop-package"
       ],
       "guideFamily": "connect-rest-api-guide",
@@ -10860,6 +10885,28 @@
         "govern",
         "retrieve",
         "ai-search",
+        "develop-package"
+      ],
+      "guideFamily": "connect-rest-api-guide",
+      "extractionMethod": "sf-docs-extractor"
+    },
+    {
+      "id": "page:95c4e14d9d0cfe0f6394",
+      "sourceType": "developer",
+      "source": "https://developer.salesforce.com/docs/data/connectapi/guide/release-notes.html",
+      "title": "Release Notes | Data 360 Connect REST API | Salesforce Developers",
+      "identifier": "/docs/data/connectapi/guide/release-notes.html",
+      "depth": 0,
+      "parent": null,
+      "contentHash": "d0e5bb265ace2ec8bba427486af90b05f97574a07fee92bc9f38a654c14a080f",
+      "status": "captured",
+      "type": "official-page",
+      "topics": [],
+      "phases": [
+        "connect",
+        "harmonize",
+        "retrieve",
+        "act",
         "develop-package"
       ],
       "guideFamily": "connect-rest-api-guide",
@@ -10968,7 +11015,7 @@
       "identifier": "/docs/data/connectapi/references",
       "depth": 0,
       "parent": null,
-      "contentHash": "a9887f5fe4cc8f20eea20719381cad0538efa3b488486a78a3e8de9319200281",
+      "contentHash": "895a4455640b7b540a57d84f0afc6242e8e5e604935ca3f61a580cd1fe449819",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -94909,7 +94956,7 @@
       "identifier": "/docs/data/data-cloud-int/guide/c360-a-thirdparty-connectors.html",
       "depth": 1,
       "parent": "Data 360 Integrations",
-      "contentHash": "a69eb338bd3d0ca281eaed23306a44daa77fcf31d0cd273ca968448757cd2226",
+      "contentHash": "bbfaad961b01c1451895ed7b7ad2a33f22ebc0641c52e42e0e7a006e4039a22b",
       "status": "captured",
       "type": "official-page",
       "topics": [
@@ -118498,6 +118545,11 @@
       "type": "covers-topic"
     },
     {
+      "from": "page:ac8aaf7b886476ab715e",
+      "to": "page:5a88aae056d128d48aa6",
+      "type": "discovered-from"
+    },
+    {
       "from": "page:50131741b77d77f07346",
       "to": "phase:connect",
       "type": "covers-phase"
@@ -118653,6 +118705,11 @@
       "type": "covers-topic"
     },
     {
+      "from": "page:7746a64e133a3201cd42",
+      "to": "page:5a88aae056d128d48aa6",
+      "type": "discovered-from"
+    },
+    {
       "from": "page:7fe6a0951b8c3de7af49",
       "to": "phase:connect",
       "type": "covers-phase"
@@ -118691,6 +118748,66 @@
       "from": "page:7fe6a0951b8c3de7af49",
       "to": "skill:sf-datacloud",
       "type": "informs-skill"
+    },
+    {
+      "from": "page:5a88aae056d128d48aa6",
+      "to": "phase:connect",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:5a88aae056d128d48aa6",
+      "to": "skill:sf-datacloud-connect",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:5a88aae056d128d48aa6",
+      "to": "phase:retrieve",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:5a88aae056d128d48aa6",
+      "to": "skill:sf-datacloud-retrieve",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:5a88aae056d128d48aa6",
+      "to": "phase:segment",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:5a88aae056d128d48aa6",
+      "to": "skill:sf-datacloud-segment",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:5a88aae056d128d48aa6",
+      "to": "phase:act",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:5a88aae056d128d48aa6",
+      "to": "skill:sf-datacloud-act",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:5a88aae056d128d48aa6",
+      "to": "phase:develop-package",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:5a88aae056d128d48aa6",
+      "to": "skill:sf-datacloud",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:5a88aae056d128d48aa6",
+      "to": "topic:1259995b8106b99e19ca",
+      "type": "covers-topic"
+    },
+    {
+      "from": "page:5a88aae056d128d48aa6",
+      "to": "topic:c540fe881d8abc9db35d",
+      "type": "covers-topic"
     },
     {
       "from": "page:b7a83d3ae0f1ff7436d2",
@@ -118816,6 +118933,56 @@
       "from": "page:41b5a7c12811c224607d",
       "to": "page:f7ba53627f6e17130464",
       "type": "discovered-from"
+    },
+    {
+      "from": "page:95c4e14d9d0cfe0f6394",
+      "to": "phase:connect",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:95c4e14d9d0cfe0f6394",
+      "to": "skill:sf-datacloud-connect",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:95c4e14d9d0cfe0f6394",
+      "to": "phase:harmonize",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:95c4e14d9d0cfe0f6394",
+      "to": "skill:sf-datacloud-harmonize",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:95c4e14d9d0cfe0f6394",
+      "to": "phase:retrieve",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:95c4e14d9d0cfe0f6394",
+      "to": "skill:sf-datacloud-retrieve",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:95c4e14d9d0cfe0f6394",
+      "to": "phase:act",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:95c4e14d9d0cfe0f6394",
+      "to": "skill:sf-datacloud-act",
+      "type": "informs-skill"
+    },
+    {
+      "from": "page:95c4e14d9d0cfe0f6394",
+      "to": "phase:develop-package",
+      "type": "covers-phase"
+    },
+    {
+      "from": "page:95c4e14d9d0cfe0f6394",
+      "to": "skill:sf-datacloud",
+      "type": "informs-skill"
     },
     {
       "from": "page:bfbf5e79ca8c66f8dd04",

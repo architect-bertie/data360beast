@@ -99,7 +99,7 @@ Discovery depth: 4
 | Customer Data Platform Billable Usage Calculations | data.c360_a_billing.htm | 2 | 8418 | https://help.salesforce.com/s/articleView?id=data.c360_a_billing.htm&language=en_US&type=5 |
 | Customer Data Platform Limits and Guidelines | data.c360_a_limits_and_guidelines_cdp.htm | 2 | 63 | https://help.salesforce.com/s/articleView?id=data.c360_a_limits_and_guidelines_cdp.htm&language=en_US&type=5 |
 | Data 360 Reportable Resource References | data.c360_a_data_usage_resource_references.htm | 2 | 4019 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_usage_resource_references.htm&language=en_US&type=5 |
-| Data Space References in Standard Consumption Tags | data.c360_a_data_usage_data_space_attribution.htm | 2 | 1612 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_usage_data_space_attribution.htm&language=en_US&type=5 |
+| Data Space References in Standard Consumption Tags | data.c360_a_data_usage_data_space_attribution.htm | 2 | 1814 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_usage_data_space_attribution.htm&language=en_US&type=5 |
 | Attribute Data Query Costs to Agentforce Sessions and API Requests | data.c360_a_data_usage_correlation_identifier.htm | 2 | 2176 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_usage_correlation_identifier.htm&language=en_US&type=5 |
 | Billing Impact of Data 360–Powered Features | data.c360_a_dc_billing_impact.htm | 2 | 1161 | https://help.salesforce.com/s/articleView?id=data.c360_a_dc_billing_impact.htm&language=en_US&type=5 |
 | Data Cloud License Billing and Limits | data.c360_a_data_cloud_license.htm | 2 | 2689 | https://help.salesforce.com/s/articleView?id=data.c360_a_data_cloud_license.htm&language=en_US&type=5 |
@@ -147,7 +147,7 @@ Discovery depth: 4
 | Hybrid Search Autodrop Best Practices | data.c360_a_hybridsearch_autodrop_best_practices.htm | 2 | 4494 | https://help.salesforce.com/s/articleView?id=data.c360_a_hybridsearch_autodrop_best_practices.htm&language=en_US&type=5 |
 | Create a Search Index Configuration with Easy Setup | data.c360_a_search_index_easy_setup_search_index.htm | 2 | 3380 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_easy_setup_search_index.htm&language=en_US&type=5 |
 | View Search Index Status and Process History | data.c360_a_search_index_view_search_index.htm | 2 | 5483 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_view_search_index.htm&language=en_US&type=5 |
-| Troubleshoot Indexing Errors with Problem Records Log | data.c360_a_search_index_problem_records.htm | 2 | 5540 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_problem_records.htm&language=en_US&type=5 |
+| Troubleshoot Indexing Errors with Problem Records Log | data.c360_a_search_index_problem_records.htm | 2 | 5533 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_problem_records.htm&language=en_US&type=5 |
 | Edit Search Index Configurations | data.c360_a_search_index_edit_search_index.htm | 2 | 1533 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_edit_search_index.htm&language=en_US&type=5 |
 | Rebuild a Search Index Configuration | data.c360_a_search_index_rebuild_search_index.htm | 2 | 3281 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_rebuild_search_index.htm&language=en_US&type=5 |
 | Delete Search Index Configurations | data.c360_a_search_index_delete_index_config.htm | 2 | 1858 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_delete_index_config.htm&language=en_US&type=5 |
@@ -155,7 +155,7 @@ Discovery depth: 4
 | Create a Search Index Configuration from a Data Kit | data.c360_a_search_index_create_index_config_data_kit.htm | 2 | 3482 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_create_index_config_data_kit.htm&language=en_US&type=5 |
 | SFR-v2-small Embedding Model Reference | data.c360_a_search_index_sfr_v2_small.htm | 2 | 2707 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_sfr_v2_small.htm&language=en_US&type=5 |
 | SFR-v3 Embedding Model Reference | data.c360_a_search_index_sfr_v3_small.htm | 2 | 2277 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_sfr_v3_small.htm&language=en_US&type=5 |
-| Unstructured Data File Formats and Connectors | data.c360_a_unstructured_data_connect.htm | 2 | 7308 | https://help.salesforce.com/s/articleView?id=data.c360_a_unstructured_data_connect.htm&language=en_US&type=5 |
+| Unstructured Data File Formats and Connectors | data.c360_a_unstructured_data_connect.htm | 2 | 7289 | https://help.salesforce.com/s/articleView?id=data.c360_a_unstructured_data_connect.htm&language=en_US&type=5 |
 | Caching or Acceleration in Data Federation | data.c360_a_accelerated_data_lake_objects.htm | 2 | 2912 | https://help.salesforce.com/s/articleView?id=data.c360_a_accelerated_data_lake_objects.htm&language=en_US&type=5 |
 | Search Index Types in Data 360 | data.c360_a_search_index_types.htm | 2 | 3036 | https://help.salesforce.com/s/articleView?id=data.c360_a_search_index_types.htm&language=en_US&type=5 |
 | Retrieve Data | data.c360_a_ai_retriever.htm | 2 | 9869 | https://help.salesforce.com/s/articleView?id=data.c360_a_ai_retriever.htm&language=en_US&type=5 |
