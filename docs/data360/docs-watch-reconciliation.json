@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-14T17:22:09.572611+00:00",
+  "generatedAt": "2026-12-14T18:33:59.088441+00:00",
   "scope": {
     "helpSeed": "https://help.salesforce.com/s/articleView?id=data.c360_a_product_considerations.htm&language=en_US&type=5",
     "developerCenter": "https://developer.salesforce.com/developer-centers/data-cloud",
@@ -17,9 +17,9 @@
     "developerPages": 3888,
     "developerCaptured": 1033,
     "developerCataloged": 2855,
-    "newPages": 2,
+    "newPages": 0,
     "removedPages": 0,
-    "changedPages": 7,
+    "changedPages": 0,
     "rehashedPages": 0,
     "staleReferences": 0,
     "uncoveredTopics": 0,
@@ -82,37 +82,13 @@
       "cataloged": 0
     }
   },
-  "newPages": [
-    "https://developer.salesforce.com/docs/data/connectapi/guide/implementation-support.html",
-    "https://developer.salesforce.com/docs/data/connectapi/guide/release-notes.html"
-  ],
+  "newPages": [],
   "removedPages": [],
-  "changedPages": [
-    "https://developer.salesforce.com/docs/data/connectapi/guide",
-    "https://developer.salesforce.com/docs/data/connectapi/guide/get-started.html",
-    "https://developer.salesforce.com/docs/data/connectapi/references",
-    "https://developer.salesforce.com/docs/data/data-cloud-int/guide/c360-a-thirdparty-connectors.html",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_connect_external_activation_platform.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_data_usage_data_space_attribution.htm&language=en_US&type=5",
-    "https://help.salesforce.com/s/articleView?id=data.c360_a_dc_resources.htm&language=en_US&type=5"
-  ],
+  "changedPages": [],
   "rehashedPages": [],
   "staleBeastReferences": [],
   "uncoveredTopics": [],
   "uncoveredPhases": [],
   "extractionFailures": [],
-  "candidateDiscrepancies": [
-    {
-      "url": "https://developer.salesforce.com/docs/data/connectapi/guide",
-      "reason": "changed source touches limits, permissions, licensing, availability, or behavior-sensitive guidance"
-    },
-    {
-      "url": "https://developer.salesforce.com/docs/data/connectapi/guide/get-started.html",
-      "reason": "changed source touches limits, permissions, licensing, availability, or behavior-sensitive guidance"
-    },
-    {
-      "url": "https://developer.salesforce.com/docs/data/connectapi/references",
-      "reason": "changed source touches limits, permissions, licensing, availability, or behavior-sensitive guidance"
-    }
-  ]
+  "candidateDiscrepancies": []
 }
