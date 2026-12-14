@@ -134,6 +134,21 @@ function isAcceptableResult(result) {
   );
 }
 
+// Salesforce Help occasionally closes a connection during extraction. Retry
+// the same official source, but still fail closed if it remains unavailable.
+async function extractWithRetry(url, refresh) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return refresh ? await helpExtractor.extract(url) : await scrape(url);
+    } catch (error) {
+      if (attempt >= 5) throw error;
+      const delayMs = 5000 * 3 ** (attempt - 1);
+      process.stderr.write(`Help extraction failed (attempt ${attempt}/5; retry in ${delayMs / 1000}s): ${url}: ${error.message}\n`);
+      await new Promise((resolve) => setTimeout(resolve, delayMs));
+    }
+  }
+}
+
 async function main() {
   const outdir = path.resolve(argValue("--outdir", "docs/data360/help"));
   const maxPages = Number(argValue("--max-pages", "0"));
@@ -187,7 +202,7 @@ async function main() {
     // Finish shorter-path updates after the capture budget is exhausted.
     if (maxPages > 0 && manifest.length >= maxPages) continue;
     process.stderr.write(`Scraping depth ${current.depth}: ${current.url}\n`);
-    const result = refresh ? await helpExtractor.extract(current.url) : await scrape(current.url);
+    const result = await extractWithRetry(current.url, refresh);
     const id = articleId(result.url);
     const fileBase = slug(result.url);
     const rawPath = path.join(outdir, "raw", `${fileBase}.md`);
